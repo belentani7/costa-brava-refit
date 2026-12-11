@@ -1,5 +1,5 @@
 {
-  "version": "2027.2",
+  "version": "2027.3",
   "profiles": {
     "gsap": [
       "gsap@3.15.1"
@@ -264,9 +264,13 @@
     {
       "source": "LottieFiles/motion-design-skill",
       "selection": [
-        "*"
+        "motion-design"
       ],
-      "note": "Motion design."
+      "note": "Motion design.",
+      "installedInRepository": true,
+      "installedSkills": [
+        "motion-design"
+      ]
     },
     {
       "source": "getpoweredbyai/DesignSkills",
