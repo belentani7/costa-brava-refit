@@ -1,5 +1,5 @@
 {
-  "version": "2027.1",
+  "version": "2027.2",
   "profiles": {
     "gsap": [
       "gsap@3.15.1"
@@ -205,14 +205,18 @@
       "selection": [
         "*"
       ],
-      "note": "Skill-only discovery; check current upstream installation and plugin-specific hooks separately."
+      "note": "Skill-only discovery; check current upstream installation and plugin-specific hooks separately.",
+      "bundledSkills": [
+        "verification-before-completion"
+      ]
     },
     {
       "source": "pbakaus/impeccable",
       "selection": [
         "impeccable"
       ],
-      "note": "Primary design critique; avoid overriding client brand."
+      "note": "Primary design critique; avoid overriding client brand.",
+      "installer": "impeccable"
     },
     {
       "source": "greensock/gsap-skills",
@@ -235,11 +239,13 @@
     {
       "source": "anthropics/skills",
       "selection": [
-        "frontend-design",
         "webapp-testing",
         "skill-creator"
       ],
-      "note": "Use for frontend and testing, not as a conflicting primary design direction."
+      "note": "Use for frontend and testing, not as a conflicting primary design direction.",
+      "bundledSkills": [
+        "frontend-design"
+      ]
     },
     {
       "source": "vercel-labs/agent-skills",
@@ -296,5 +302,9 @@
       "reason": "Legacy compatibility; use sharp instead."
     }
   ],
-  "policy": "Catalog entries are candidates, not a claim of installed packages. Resolve metadata, licenses, peer requirements and security before installation. Use one runtime engine per capability."
+  "policy": "Catalog entries are candidates, not installed packages. Resolve metadata and exact versions, inspect licenses, isolate alternative packages, keep native lifecycle scripts disabled until reviewed. Use one runtime engine per capability.",
+  "cliVersions": {
+    "skills": "1.10.1",
+    "impeccable": "4.13.8"
+  }
 }
