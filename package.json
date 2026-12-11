@@ -7,10 +7,15 @@
     "build": "node scripts/build.mjs",
     "dev": "node scripts/preview.mjs",
     "start": "node scripts/preview.mjs",
-    "test": "node scripts/verify.mjs && node --test scripts/provider.test.mjs && npm run test:chat && npm run test:context",
+    "test": "node scripts/verify.mjs && node --test scripts/provider.test.mjs && npm run test:chat && npm run test:context && npm run test:toolkit && npm run test:motion",
     "configure": "node scripts/configure.mjs",
     "test:chat": "node concierge/test.mjs",
-    "test:context": "node concierge/test-context.mjs"
+    "test:context": "node concierge/test-context.mjs",
+    "toolkit:list": "node scripts/toolkit.mjs list",
+    "toolkit:skills": "node scripts/toolkit.mjs skills",
+    "toolkit:packages": "node scripts/toolkit.mjs packages",
+    "test:toolkit": "node scripts/verify-toolkit.mjs",
+    "test:motion": "node scripts/verify-motion.mjs"
   },
   "engines": {
     "node": ">=22"
