@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "policy": "Inventory first. Existing command or installed exact package ID satisfies a requirement. Never automatically upgrade, replace, or install a second Node/Python distribution. Optional tools require selected profile. No global NPM packages or paid software.",
+  "profiles": {
+    "core": [
+      {
+        "id": "Git.Git",
+        "command": "git"
+      },
+      {
+        "id": "GitHub.cli",
+        "command": "gh"
+      },
+      {
+        "id": "OpenJS.NodeJS.LTS",
+        "command": "node"
+      },
+      {
+        "id": "Microsoft.PowerShell",
+        "command": "pwsh"
+      },
+      {
+        "id": "Microsoft.VisualStudioCode",
+        "command": "code"
+      },
+      {
+        "id": "astral-sh.uv",
+        "command": "uv"
+      },
+      {
+        "id": "Google.CloudSDK",
+        "command": "gcloud"
+      }
+    ],
+    "development": [
+      {
+        "id": "BurntSushi.ripgrep.MSVC",
+        "command": "rg"
+      },
+      {
+        "id": "jqlang.jq",
+        "command": "jq"
+      },
+      {
+        "id": "7zip.7zip",
+        "command": "7z"
+      }
+    ],
+    "media": [
+      {
+        "id": "Gyan.FFmpeg",
+        "command": "ffmpeg"
+      },
+      {
+        "id": "ImageMagick.ImageMagick",
+        "command": "magick"
+      },
+      {
+        "id": "Inkscape.Inkscape",
+        "command": "inkscape"
+      }
+    ]
+  },
+  "existingViaOtherInstallers": [
+    "python",
+    "npm",
+    "vercel"
+  ],
+  "notes": "IDs must be verified via winget show against winget source before install; commands not on PATH may still be installed. No automatic reboot."
+}
