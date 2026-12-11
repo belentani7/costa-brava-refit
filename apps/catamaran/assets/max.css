@@ -113,3 +113,24 @@ body.party :is(a,button,select,input,textarea,summary):focus-visible{outline-col
 }
 @media(prefers-reduced-motion:reduce){body.sailing *,body.party *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{body.sailing,body.party{background:white;color:black}}
+
+/* BELENTANI chromatic + kinetic design: no new fonts or layout shifts. */
+.hero h1,.sectionhead h2,.split h2{text-wrap:balance}
+.hero p,.sectionhead p{text-wrap:pretty}
+.hero-art,.cardmedia,.gallery-tile{overflow:hidden}
+:where(.button,.cardbody a,.cb-chat-open){transition:background-color .22s ease,color .22s ease,border-color .22s ease}
+@supports (color: color-mix(in oklch, black, white)){
+  body{--motion-soft:color-mix(in oklch,var(--accent) 10%,var(--paper));--motion-outline:color-mix(in oklch,var(--accent) 65%,var(--ink))}
+  .port-card:hover,.card:focus-within{border-color:var(--motion-outline)}
+  .button:focus-visible,.cb-chat-open:focus-visible{outline:2px solid var(--motion-outline);outline-offset:4px}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .button,.cardbody a{transition:background-color .22s ease,color .22s ease,border-color .22s ease,transform .22s cubic-bezier(.2,.7,.2,1)}
+ .button:hover,.cardbody a:hover{transform:translateY(-2px)}
+ .button:active,.cardbody a:active{transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero h1,.sectionhead h2,.cardmedia img,.hero-art img,.gallery-tile img{animation:none!important;transition:none!important}
+ .button,.cardbody a,.cb-chat-open{transition:none!important}
+ html{scroll-behavior:auto!important}
+}
