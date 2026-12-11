@@ -6,3 +6,25 @@
 @media(min-width:1000px){.sailing .hero{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch;min-height:clamp(580px,72vh,760px);background:#ecf0e7}.sailing .hero-art{position:relative;inset:auto;z-index:0;min-height:100%;grid-column:2;grid-row:1}.sailing .hero-art:before{background:linear-gradient(0deg,#082d4055,transparent 30%)}.sailing .hero-art .photo{object-position:55% center}.sailing .hero-copy{grid-column:1;grid-row:1;max-width:none;padding:70px clamp(35px,5vw,85px);color:#153b43;justify-content:center}.sailing .hero .eyebrow{color:#30655e}.sailing .hero h1{font-size:clamp(56px,6.1vw,95px);line-height:1;letter-spacing:-.055em}.sailing .hero p{color:#254c50;opacity:1}.sailing .hero .button{background:#0d726b;color:#fff}.sailing .hero .outline{background:transparent;color:#153b43}.party #experiencias .card:first-child{display:grid;grid-template-columns:1.2fr 1fr}.party #experiencias .card:first-child .cardbody{justify-content:center}.party #experiencias .card:first-child .cardbody a{margin-top:5px}.party #experiencias .card:first-child .cardmedia{height:100%;min-height:350px}.party .hero{min-height:clamp(600px,80vh,860px)}}
 @media(max-width:700px){.party #experiencias .cards{grid-template-columns:1fr}.party #experiencias .card:first-child{grid-column:auto}.party #experiencias .card:first-child .cardmedia{height:260px}.header .wrap{gap:8px}.hero .actions .button{flex:1 1 44%;font-size:13px}.form .selected-provider{font-size:13px}.booking .form{padding:16px}.booking .split{gap:30px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.photo{transition:none!important}}
+
+
+/* BELENTANI chromatic + kinetic design: no new fonts or layout shifts. */
+.hero h1,.sectionhead h2,.split h2{text-wrap:balance}
+.hero p,.sectionhead p{text-wrap:pretty}
+.hero-art,.cardmedia,.gallery-tile{overflow:hidden}
+:where(.button,.cardbody a,.cb-chat-open){transition:background-color .22s ease,color .22s ease,border-color .22s ease}
+@supports (color: color-mix(in oklch, black, white)){
+  body{--motion-soft:color-mix(in oklch,var(--accent) 10%,var(--paper));--motion-outline:color-mix(in oklch,var(--accent) 65%,var(--ink))}
+  .port-card:hover,.card:focus-within{border-color:var(--motion-outline)}
+  .button:focus-visible,.cb-chat-open:focus-visible{outline:2px solid var(--motion-outline);outline-offset:4px}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .button,.cardbody a{transition:background-color .22s ease,color .22s ease,border-color .22s ease,transform .22s cubic-bezier(.2,.7,.2,1)}
+ .button:hover,.cardbody a:hover{transform:translateY(-2px)}
+ .button:active,.cardbody a:active{transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero h1,.sectionhead h2,.cardmedia img,.hero-art img,.gallery-tile img{animation:none!important;transition:none!important}
+ .button,.cardbody a,.cb-chat-open{transition:none!important}
+ html{scroll-behavior:auto!important}
+}
