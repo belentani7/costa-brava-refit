@@ -1,0 +1,115 @@
+{
+  "method": "Chromium inline local assets on actual homepage HTML; image/network requests blocked; no real booking",
+  "results": [
+    {
+      "brand": "catamaran",
+      "lang": "es",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "ca",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "en",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "fr",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "de",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "it",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "pt",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "nl",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "pl",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "cs",
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "lang": "ru",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "es",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "ca",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "en",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "fr",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "de",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "it",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "pt",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "nl",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "pl",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "cs",
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "lang": "ru",
+      "status": "pass"
+    }
+  ]
+}

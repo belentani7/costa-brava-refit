@@ -1,0 +1,318 @@
+{
+  "sampledSyntheticTypos": 2009,
+  "correct": 1787,
+  "accuracy": 0.8894972623195619,
+  "fallback": 201,
+  "wrong": 21,
+  "behaviorAssertions": 11,
+  "byLanguage": {
+    "es": {
+      "total": 253,
+      "correct": 236,
+      "fallback": 15
+    },
+    "ca": {
+      "total": 172,
+      "correct": 140,
+      "fallback": 28
+    },
+    "en": {
+      "total": 214,
+      "correct": 180,
+      "fallback": 31
+    },
+    "fr": {
+      "total": 180,
+      "correct": 170,
+      "fallback": 9
+    },
+    "de": {
+      "total": 172,
+      "correct": 156,
+      "fallback": 15
+    },
+    "it": {
+      "total": 170,
+      "correct": 154,
+      "fallback": 15
+    },
+    "pt": {
+      "total": 178,
+      "correct": 155,
+      "fallback": 21
+    },
+    "nl": {
+      "total": 161,
+      "correct": 140,
+      "fallback": 20
+    },
+    "pl": {
+      "total": 171,
+      "correct": 151,
+      "fallback": 17
+    },
+    "cs": {
+      "total": 169,
+      "correct": 148,
+      "fallback": 18
+    },
+    "ru": {
+      "total": 169,
+      "correct": 157,
+      "fallback": 12
+    }
+  },
+  "failures": [
+    {
+      "input": "hey qe tal",
+      "expected": "es/greet",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "hey que taal",
+      "expected": "es/greet",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "hayy plazas",
+      "expected": "es/availability",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "ahy hueco",
+      "expected": "es/availability",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "hya sitio",
+      "expected": "es/availability",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "punto dee encuentro",
+      "expected": "es/boarding",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "sol nuestro grupo",
+      "expected": "es/private",
+      "actual": "es/group"
+    },
+    {
+      "input": "sii llueve",
+      "expected": "es/weather",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "mla tiempo",
+      "expected": "es/weather",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "ha menu",
+      "expected": "es/food",
+      "actual": "ca/food"
+    },
+    {
+      "input": "bb",
+      "expected": "es/food",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "sni gluten",
+      "expected": "es/allergy",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "s puede nadar",
+      "expected": "es/safety",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "pag online",
+      "expected": "es/payment",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "ml servicio",
+      "expected": "es/complaint",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "roa para barco",
+      "expected": "es/bring",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "ees un robot",
+      "expected": "es/identity",
+      "actual": "es/fallback"
+    },
+    {
+      "input": "hol bones",
+      "expected": "ca/greet",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "obn dia",
+      "expected": "ca/greet",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "bon di",
+      "expected": "ca/greet",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "ei quue tal",
+      "expected": "ca/greet",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "ei que atl",
+      "expected": "ca/greet",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "hoa",
+      "expected": "ca/greet",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "pru",
+      "expected": "ca/price",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "quant va",
+      "expected": "ca/price",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "hi haa places",
+      "expected": "ca/availability",
+      "actual": "en/greet"
+    },
+    {
+      "input": "efr una reserva",
+      "expected": "ca/booking",
+      "actual": "es/booking"
+    },
+    {
+      "input": "fer un reserva",
+      "expected": "ca/booking",
+      "actual": "es/booking"
+    },
+    {
+      "input": "quant dua",
+      "expected": "ca/duration",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "pun de trobada",
+      "expected": "ca/boarding",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "viatge ammb familia",
+      "expected": "ca/family",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "sii plou",
+      "expected": "ca/weather",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "ma temps",
+      "expected": "ca/weather",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "mal mar",
+      "expected": "ca/weather",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "mala marr",
+      "expected": "ca/weather",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "hi ha mnu",
+      "expected": "ca/food",
+      "actual": "en/greet"
+    },
+    {
+      "input": "sco allergic",
+      "expected": "ca/allergy",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "cadira ed rodes",
+      "expected": "ca/access",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "mall servei",
+      "expected": "ca/complaint",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "qu cal portar",
+      "expected": "ca/bring",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "que call portar",
+      "expected": "ca/bring",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "rob vaixell",
+      "expected": "ca/bring",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "soom un grup",
+      "expected": "ca/group",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "som nu grup",
+      "expected": "ca/group",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "som un gru",
+      "expected": "ca/group",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "gup gran",
+      "expected": "ca/group",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "et huma",
+      "expected": "ca/identity",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "tes robot",
+      "expected": "ca/identity",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "qiu ets",
+      "expected": "ca/identity",
+      "actual": "ca/fallback"
+    },
+    {
+      "input": "hii",
+      "expected": "en/greet",
+      "actual": "en/fallback"
+    }
+  ],
+  "limitation": "Synthetic typo robustness check against indexed canonical phrases; not independent real-user evaluation."
+}

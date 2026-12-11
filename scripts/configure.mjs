@@ -1,0 +1,1 @@
+import {resolve} from 'node:path';import {activate} from './provider.mjs';const root=resolve(import.meta.dirname,'..');const [brand,provider]=process.argv.slice(2);if(!brand)throw Error('npm run configure -- catamaran|despedidas [operator|fareharbor|new-provider]');console.log(`${await activate(root,brand,provider)} pages updated. Run npm test && npm run build.`);

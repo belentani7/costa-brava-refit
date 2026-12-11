@@ -1,0 +1,2 @@
+# Reglas de ingeniería
+Priorizar la recuperación sobre reescrituras; dos identidades distintas, Lloret como centro geográfico, traducciones completas, diseño adulto y editorial, reservas externas verificadas, no inventar precios ni disponibilidad. No publicar el laboratorio. Probar teclado, formularios, resolución 320–1440 y reducción de movimiento. No subir secretos ni datos de clientes. Revisar visualmente antes de entregar. No usar métricas de líneas como objetivo aislado.

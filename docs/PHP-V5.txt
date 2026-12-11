@@ -1,0 +1,3 @@
+No syntax errors detected in apps/despedidas/index.php
+No syntax errors detected in apps/catamaran/index.php
+No syntax errors detected in integrations/wordpress/costa-brava-booking/costa-brava-booking.php

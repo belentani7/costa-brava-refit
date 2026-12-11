@@ -1,0 +1,9 @@
+
+> costa-brava-sailing-despedidas-max@4.1.0 test
+> node scripts/verify.mjs
+
+{
+  "pages": 122,
+  "refs": 3316,
+  "failures": []
+}

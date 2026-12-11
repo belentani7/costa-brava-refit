@@ -1,0 +1,45 @@
+{
+  "method": "Chromium set_content with local CSS/JS and images embedded; no real navigation or payment",
+  "results": [
+    {
+      "brand": "catamaran",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "width": 1440,
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "width": 1440,
+      "status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "pages": 122,
+  "local_references_checked": 3316,
+  "static_errors": [],
+  "browser_scenarios": [
+    {
+      "brand": "catamaran",
+      "width": 390,
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/catamaran/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/catamaran/es/index.html\", waiting until \"load\"\n",
+      "browserErrors": []
+    },
+    {
+      "brand": "catamaran",
+      "width": 1440,
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/catamaran/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/catamaran/es/index.html\", waiting until \"load\"\n",
+      "browserErrors": []
+    },
+    {
+      "brand": "catamaran",
+      "width": 320,
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/catamaran/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/catamaran/es/index.html\", waiting until \"load\"\n",
+      "browserErrors": []
+    },
+    {
+      "brand": "catamaran",
+      "width": 768,
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/catamaran/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/catamaran/es/index.html\", waiting until \"load\"\n",
+      "browserErrors": []
+    },
+    {
+      "brand": "despedidas",
+      "width": 390,
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/despedidas/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/despedidas/es/index.html\", waiting until \"load\"\n",
+      "browserErrors": []
+    },
+    {
+      "brand": "despedidas",
+      "width": 1440,
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/despedidas/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/despedidas/es/index.html\", waiting until \"load\"\n",
+      "browserErrors": []
+    },
+    {
+      "brand": "despedidas",
+      "width": 320,
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/despedidas/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/despedidas/es/index.html\", waiting until \"load\"\n",
+      "browserErrors": []
+    },
+    {
+      "brand": "despedidas",
+      "width": 768,
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/despedidas/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/despedidas/es/index.html\", waiting until \"load\"\n",
+      "browserErrors": []
+    },
+    {
+      "brand": "catamaran",
+      "detail": "private",
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/catamaran/es/private.html\nCall log:\n  - navigating to \"https://preview.invalid/catamaran/es/private.html\", waiting until \"load\"\n"
+    },
+    {
+      "brand": "despedidas",
+      "detail": "group",
+      "status": "fail",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/despedidas/es/group.html\nCall log:\n  - navigating to \"https://preview.invalid/despedidas/es/group.html\", waiting until \"load\"\n"
+    }
+  ],
+  "inline_browser_scenarios": [
+    {
+      "brand": "catamaran",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "brand": "catamaran",
+      "width": 1440,
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "width": 390,
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "brand": "despedidas",
+      "width": 1440,
+      "status": "pass"
+    }
+  ],
+  "inline_note": "Chromium set_content with local CSS/JS and images embedded for tests only. Local HTTP and synthetic navigations blocked; external bookings not submitted."
+}

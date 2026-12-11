@@ -1,0 +1,20 @@
+{
+  "languages": 11,
+  "intents_per_language": 22,
+  "canonical_queries": 827,
+  "synthetic_examples": 18080,
+  "by_language": {
+    "es": 2255,
+    "ca": 1562,
+    "en": 1933,
+    "fr": 1613,
+    "de": 1546,
+    "it": 1531,
+    "pt": 1606,
+    "nl": 1457,
+    "pl": 1530,
+    "cs": 1518,
+    "ru": 1529
+  },
+  "note": "Synthetic augmentation; not neural training. Eval split is a phrase family designation, not an independent benchmark because canonical queries remain in runtime index."
+}

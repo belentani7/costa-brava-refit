@@ -1,0 +1,7 @@
+
+> costa-brava-sailing-despedidas-max@4.1.0 build
+> node scripts/build.mjs
+
+Builds independientes: dist/catamaran, dist/despedidas (staging, noindex).
+No syntax errors detected in apps/catamaran/index.php
+No syntax errors detected in apps/despedidas/index.php
