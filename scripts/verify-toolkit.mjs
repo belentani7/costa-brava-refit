@@ -20,3 +20,9 @@ const verified=JSON.parse(await read('toolkit/verified-skills-source.json'));
 for(const f of verified){const p=f.name+'/'+f.dest;const a=await read('.agents/skills/'+p);assert.equal(await read('.claude/skills/'+p),a);const bytes=Buffer.from(a);assert.equal(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),f.blob);}
 assert.equal(c.cliVersions.skills,'1.10.1');assert.equal(c.cliVersions.impeccable,'4.13.8');
 console.log('Additional upstream skill files and pinned tools checked');
+
+const lottie=JSON.parse(await read('toolkit/lottie-motion-source.json'));
+assert.equal(lottie.files.length,19);
+for(const f of lottie.files){const path='motion-design/'+f.path;const a=await read('.agents/skills/'+path);assert.equal(await read('.claude/skills/'+path),a);const bytes=Buffer.from(a);assert.equal(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),f.blob);}
+assert.ok(c.skills.find(s=>s.source==='LottieFiles/motion-design-skill').installedInRepository);
+console.log('Complete LottieFiles motion-design references and hashes checked');
