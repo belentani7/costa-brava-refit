@@ -1,0 +1,39 @@
+{
+  "source": "https://github.com/greensock/gsap-skills",
+  "license": "MIT",
+  "files": [
+    {
+      "name": "gsap-core",
+      "blob": "98639432f4112b664aa5e53cf5d8ea1a4697eff9"
+    },
+    {
+      "name": "gsap-timeline",
+      "blob": "1fed372b0e5276b2a207d80bc23f81180a0dff55"
+    },
+    {
+      "name": "gsap-scrolltrigger",
+      "blob": "6d8c09f2136c108595c9e0db859c4a39460e99cf"
+    },
+    {
+      "name": "gsap-plugins",
+      "blob": "bb5f7483038adf26a889c8b2b85e3ef2cf0141dc"
+    },
+    {
+      "name": "gsap-utils",
+      "blob": "367e405e027936ce6b5fb85ec996beb135715194"
+    },
+    {
+      "name": "gsap-react",
+      "blob": "e2e51805457943cd4982fe792b858c14fa2c3c8f"
+    },
+    {
+      "name": "gsap-performance",
+      "blob": "05792acf5b0ea7fd30042cdc5e91282e8e047898"
+    },
+    {
+      "name": "gsap-frameworks",
+      "blob": "3c2df8611b61d0c97abb8d32ed922ce8207424e5"
+    }
+  ],
+  "licenseBlob": "fa2fe218371ee47b741db9d0fa7cf17cddc03eb8"
+}
