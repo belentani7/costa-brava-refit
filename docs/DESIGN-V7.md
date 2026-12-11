@@ -1,0 +1,3 @@
+# V7 — Alternative editorial
+
+Two independent art directions. Catamaran: warm ivory, earth brown, editorial serif, horizontal masthead and panoramic illustration, alternating experience rows. Despedidas: charcoal, chartreuse and asymmetrical poster composition. No nautical flags, external typefaces, red/blue/yellow signal palette, rounded pill buttons or competitor assets. Essential navigation, localizations, booking links and Núria remain unchanged. Existing images are illustrative and labelled. Source changes are isolated on the v7-editorial-alternative branch; existing hosting remains unchanged until preview QA.

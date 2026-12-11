@@ -6,3 +6,110 @@
 @media(min-width:1000px){.sailing .hero{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch;min-height:clamp(580px,72vh,760px);background:#ecf0e7}.sailing .hero-art{position:relative;inset:auto;z-index:0;min-height:100%;grid-column:2;grid-row:1}.sailing .hero-art:before{background:linear-gradient(0deg,#082d4055,transparent 30%)}.sailing .hero-art .photo{object-position:55% center}.sailing .hero-copy{grid-column:1;grid-row:1;max-width:none;padding:70px clamp(35px,5vw,85px);color:#153b43;justify-content:center}.sailing .hero .eyebrow{color:#30655e}.sailing .hero h1{font-size:clamp(56px,6.1vw,95px);line-height:1;letter-spacing:-.055em}.sailing .hero p{color:#254c50;opacity:1}.sailing .hero .button{background:#0d726b;color:#fff}.sailing .hero .outline{background:transparent;color:#153b43}.party #experiencias .card:first-child{display:grid;grid-template-columns:1.2fr 1fr}.party #experiencias .card:first-child .cardbody{justify-content:center}.party #experiencias .card:first-child .cardbody a{margin-top:5px}.party #experiencias .card:first-child .cardmedia{height:100%;min-height:350px}.party .hero{min-height:clamp(600px,80vh,860px)}}
 @media(max-width:700px){.party #experiencias .cards{grid-template-columns:1fr}.party #experiencias .card:first-child{grid-column:auto}.party #experiencias .card:first-child .cardmedia{height:260px}.header .wrap{gap:8px}.hero .actions .button{flex:1 1 44%;font-size:13px}.form .selected-provider{font-size:13px}.booking .form{padding:16px}.booking .split{gap:30px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.photo{transition:none!important}}
+
+
+/* V7 – original editorial alternative. System fonts, no flags, no external assets. */
+body.sailing{--paper:#f5f2ea;--panel:#fffdf7;--ink:#252722;--muted:#595c54;--line:#cfc9bd;--accent:#754c36;--on:#fff;--nav:#252822;--navink:#f5f2ea;--hero:#ebe5d8;--heroink:#252722;--tint:#eae5da;--display:400 clamp(54px,7vw,112px)/.93 Georgia,serif;--heading:400 clamp(35px,4.7vw,72px)/1.02 Georgia,serif}
+body.party{--paper:#181918;--panel:#232521;--ink:#f6f5ee;--muted:#b9bdb3;--line:#474a42;--accent:#d9ef95;--on:#151a10;--nav:#111310;--navink:#f6f5ee;--hero:#181918;--heroink:#f6f5ee;--tint:#252820;--display:900 clamp(48px,7.8vw,116px)/.91 Arial,sans-serif;--heading:800 clamp(34px,4.6vw,68px)/1 Arial,sans-serif}
+body.sailing,body.party{font-family:Arial,sans-serif;overflow-wrap:anywhere}
+body.sailing .header,body.party .header{box-shadow:none;background:var(--paper);border-bottom:1px solid var(--line)}
+body.sailing .top,body.party .top{background:var(--paper);color:var(--muted);border-bottom:1px solid var(--line);letter-spacing:.13em}
+body.sailing .brand{font-family:Georgia,serif;font-weight:400;font-size:23px;letter-spacing:-.05em}
+body.party .brand{font-weight:900;font-size:19px;letter-spacing:-.06em;text-transform:uppercase}
+body.sailing .logo,body.party .logo{display:none}
+body.sailing .button,body.party .button{border-radius:0;box-shadow:none;text-transform:none;min-height:48px}
+body.sailing .button:not(.outline),body.party .button:not(.outline){background:var(--accent);color:var(--on)}
+body.sailing .button.outline,body.party .button.outline{color:inherit;border:1px solid currentColor;background:transparent}
+body.sailing .eyebrow:before,body.party .eyebrow:before{display:none}
+body.sailing .eyebrow,body.party .eyebrow{letter-spacing:.18em;font-size:11px}
+body.sailing .hero,body.party .hero{isolation:isolate;overflow:visible;min-height:0;background:var(--paper);color:var(--ink);gap:0;align-items:stretch}
+body.sailing .hero{display:flex;flex-direction:column;padding:0 clamp(18px,5vw,84px) clamp(18px,3vw,42px)}
+body.sailing .hero-copy{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);column-gap:clamp(20px,5vw,88px);align-items:end;max-width:none;padding:clamp(42px,6vw,100px) 0 42px;background:none;color:var(--ink)}
+body.sailing .hero .eyebrow{grid-column:1/-1;color:var(--accent);margin-bottom:20px}
+body.sailing .hero h1{grid-column:1;grid-row:2/4;font:var(--display);letter-spacing:-.075em;margin:0;max-width:16ch}
+body.sailing .hero p{grid-column:2;grid-row:2;max-width:38ch;color:var(--muted);opacity:1;font-size:clamp(16px,1.4vw,21px);margin:0 0 20px}
+body.sailing .hero .actions{grid-column:2;grid-row:3;align-self:start}
+body.sailing .hero-art{position:relative;inset:auto;z-index:0;height:clamp(300px,46vw,590px);min-height:0;width:100%;background:#c9c4b8}
+body.sailing .hero-art:before,body.sailing .hero-art:after{display:none}
+body.sailing .hero-art .photo{object-position:center 55%;filter:saturate(.72) contrast(.96)}
+body.sailing .hero-art .caption,body.party .hero-art .caption{font-size:11px;max-width:94%;background:#141713e8;color:#fff;bottom:12px;right:12px}
+body.sailing .hero-art .shader,body.party .hero-art .shader{display:none}
+body.sailing .stats{background:var(--paper);border-top:1px solid var(--line)}
+body.sailing .stats .stat strong{font-family:Georgia,serif;font-weight:400}
+body.sailing section,body.party section{padding:clamp(48px,7vw,108px) 0}
+body.sailing .sectionhead h2,body.sailing .split h2,body.sailing .faq h2,body.sailing .booking h2{color:var(--ink);font:var(--heading);letter-spacing:-.065em}
+body.sailing #experiencias .cards{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
+body.sailing #experiencias .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:transparent;box-shadow:none;border:0;border-bottom:1px solid var(--line);padding:24px 0;gap:clamp(22px,6vw,90px);align-items:center}
+body.sailing #experiencias .card:nth-child(even) .cardmedia{order:2}
+body.sailing #experiencias .cardmedia{height:clamp(210px,28vw,370px)}
+body.sailing #experiencias .cardbody{padding:clamp(8px,2vw,32px);max-width:55ch}
+body.sailing #experiencias .cardbody h3{font-size:clamp(30px,4vw,60px);letter-spacing:-.055em}
+body.sailing .cardmedia .num,body.party .cardmedia .num{border-radius:0;background:#141713e8}
+body.sailing .booking{background:#252822;color:#f5f2ea}
+body.sailing .booking h2{color:#f5f2ea}
+body.sailing .booking .notice{color:#e5e0d4}
+body.sailing .booking .split>div .button{background:#f5f2ea;color:#252822}
+body.sailing .booking .form,body.party .booking .form{border-radius:0;box-shadow:none;border:1px solid var(--line)}
+body.sailing .deck-visual{background:var(--panel)}
+body.sailing .gallery-grid{grid-template-columns:1fr 1fr 1fr;gap:4px}
+body.sailing .gallery-tile:first-child{min-height:300px}
+body.sailing .gallery-tile:after,body.party .gallery-tile:after{border-radius:0;background:#161916e8}
+body.party .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:clamp(550px,70vh,780px);padding:clamp(16px,3vw,42px);gap:clamp(18px,3vw,44px)}
+body.party .hero-art{position:relative;inset:auto;z-index:0;min-height:0;grid-column:1;grid-row:1;background:#34382d;overflow:hidden}
+body.party .hero-art:before{background:linear-gradient(0deg,#11150f80,transparent 45%)}
+body.party .hero-art:after{display:none}
+body.party .hero-art .photo{filter:saturate(.7) contrast(1.05);object-position:55% center}
+body.party .hero-copy{position:relative;grid-column:2;grid-row:1;max-width:none;padding:clamp(24px,4vw,60px) clamp(8px,2vw,32px);background:none;color:var(--ink);justify-content:center;align-items:flex-start;border-top:6px solid var(--accent)}
+body.party .hero .eyebrow{color:var(--accent)}
+body.party .hero h1{font:var(--display);letter-spacing:-.075em;max-width:11ch;margin:28px 0;text-transform:uppercase;overflow-wrap:normal;hyphens:auto}
+body.party .hero p{color:var(--muted);font-size:clamp(16px,1.4vw,21px);max-width:38ch}
+body.party .hero .button:not(.outline),body.party .cardbody a,body.party .booking .split>div .button{background:var(--accent);color:var(--on)}
+body.party .stats{background:#d9ef95;color:#151a10}
+body.party .stat span{color:#353e2b}
+body.party .stat{border-color:#aabf75}
+body.party .sectionhead h2,body.party .split h2,body.party .faq h2,body.party .booking h2{font:var(--heading);letter-spacing:-.065em;color:var(--ink)}
+body.party #experiencias .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+body.party #experiencias .card,body.party #experiencias .card:first-child{display:flex;flex-direction:column;grid-column:auto;border:1px solid var(--line);background:var(--panel);box-shadow:none}
+body.party #experiencias .cardmedia,body.party #experiencias .card:first-child .cardmedia{height:clamp(230px,30vw,420px);min-height:0}
+body.party #experiencias .cardbody,body.party #experiencias .card:first-child .cardbody{padding:clamp(18px,2.4vw,35px)}
+body.party #experiencias .cardbody h3,body.party #experiencias .card:first-child .cardbody h3{font-size:clamp(24px,3vw,42px);letter-spacing:-.05em}
+body.party .cardbody a{margin-top:auto;min-height:48px}
+body.party .booking{background:#292c25;color:var(--ink)}
+body.party .booking .notice{color:var(--muted)}
+body.party .port-card{border:1px solid var(--line)}
+body.party .cb-chat-open,body.party .cb-chat-head,body.party .cb-chat-form button,body.party .cb-chat-bubble.visitor{background:#303c25;color:#fff}
+body.sailing .cb-chat-open,body.sailing .cb-chat-head,body.sailing .cb-chat-form button,body.sailing .cb-chat-bubble.visitor{background:#754c36;color:#fff}
+body.party .facts div{background:var(--panel)}
+body.party .detailhero:not(.with-photo){background:var(--paper)}
+body.sailing .detailhero:not(.with-photo){background:var(--tint)}
+body.sailing .detailhero.with-photo:before{background:linear-gradient(90deg,#22251deb,#22251d66 65%,#22251d22)}
+body.party .detailhero.with-photo:before{background:linear-gradient(90deg,#141713ef,#14171377 65%,#14171322)}
+body.sailing :is(a,button,select,input,textarea,summary):focus-visible{outline-color:#a5683f}
+body.party :is(a,button,select,input,textarea,summary):focus-visible{outline-color:#d9ef95}
+@media(max-width:900px){
+ body.sailing .hero-copy{grid-template-columns:1fr;gap:0;padding:40px 0 26px}
+ body.sailing .hero .eyebrow,body.sailing .hero h1,body.sailing .hero p,body.sailing .hero .actions{grid-column:1;grid-row:auto}
+ body.sailing .hero h1{font-size:clamp(44px,9vw,76px);margin:0 0 20px}
+ body.sailing .hero p{margin-bottom:20px}
+ body.party .hero{display:flex;flex-direction:column-reverse;min-height:0;padding:18px}
+ body.party .hero-art{min-height:clamp(290px,65vw,480px)}
+ body.party .hero-copy{padding:26px 0}
+ body.party .hero h1{font-size:clamp(45px,10vw,76px)}
+ body.party #experiencias .cards{grid-template-columns:1fr 1fr}
+ body.sailing .gallery-grid{grid-template-columns:1fr 1fr}
+ body.sailing .gallery-tile:first-child{grid-column:span 2}
+}
+@media(max-width:600px){
+ body.sailing .brand,body.party .brand{font-size:14px;max-width:calc(100% - 135px)}
+ body.sailing .hero-art{height:300px}
+ body.sailing #experiencias .card{display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:20px 0}
+ body.sailing #experiencias .card:nth-child(even) .cardmedia{order:0}
+ body.sailing #experiencias .cardbody{padding:8px 0 14px}
+ body.sailing .gallery-grid,body.party #experiencias .cards{grid-template-columns:1fr}
+ body.sailing .gallery-tile:first-child{grid-column:auto;min-height:240px}
+ body.party #experiencias .cardmedia,body.party #experiencias .card:first-child .cardmedia{height:280px}
+ body.sailing .hero .actions .button,body.party .hero .actions .button{min-width:0;flex:1 1 43%;padding:12px 10px}
+ body.party .footer,body.sailing .footer{padding-bottom:115px}
+}
+@media(prefers-reduced-motion:reduce){body.sailing *,body.party *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{body.sailing,body.party{background:white;color:black}}
