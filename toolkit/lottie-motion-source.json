@@ -1,0 +1,82 @@
+{
+  "source": "https://github.com/LottieFiles/motion-design-skill",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "blob": "4246c64986636d6ed2ab8ed4a571eaa77b455502"
+    },
+    {
+      "path": "reference/export-and-render.md",
+      "blob": "4d1979f658c162ce12f56ac3696b9437c72a60e7"
+    },
+    {
+      "path": "director/core-philosophy.md",
+      "blob": "b48ea367dca840ec251b4cc36adbdc6df34c243f"
+    },
+    {
+      "path": "director/motion-personality.md",
+      "blob": "63e319397123f15169af44e3da904d32fd8a34c9"
+    },
+    {
+      "path": "reference/property-selection.md",
+      "blob": "21e8594a4eb360093b22aa3ed3146dbb513618ce"
+    },
+    {
+      "path": "reference/timing-easing-tables.md",
+      "blob": "810de35c9923d8f43ffc37aeef70faebb7e5bbfc"
+    },
+    {
+      "path": "patterns/entrance-exit.md",
+      "blob": "4f3dc318565fce5ae410da5c95448bc786d1407f"
+    },
+    {
+      "path": "patterns/state-feedback.md",
+      "blob": "8efb7209986ee450a11df829c413a943ff156de7"
+    },
+    {
+      "path": "director/choreography.md",
+      "blob": "8b0322efe715247e4e120c561d2023308d2273a2"
+    },
+    {
+      "path": "director/emotion-mapping.md",
+      "blob": "3a923b76b405231074881f5f27415a7ec8978fd6"
+    },
+    {
+      "path": "reference/quality-checklist.md",
+      "blob": "a3d7033f744256e3b6d45468b64a3f19b48ebb6e"
+    },
+    {
+      "path": "reference/troubleshooting.md",
+      "blob": "dbae0ebed28c920893393d9210661c1c4e27bf64"
+    },
+    {
+      "path": "director/decision-framework.md",
+      "blob": "040e1ed776993ea0071388425143e39bc7664d0b"
+    },
+    {
+      "path": "director/disney-principles.md",
+      "blob": "4e573031d960aaf69aeea9aa42a2d00a1985afcc"
+    },
+    {
+      "path": "director/narrative-structure.md",
+      "blob": "c989603d1e8749220e66d7273f349bb69db72b82"
+    },
+    {
+      "path": "director/context-adaptation.md",
+      "blob": "97bc36ee57deb70b2c721caaad41b76191a066dd"
+    },
+    {
+      "path": "patterns/ambient-continuous.md",
+      "blob": "17d6533571b39a1e8a171b6366623bf8df6c1e1b"
+    },
+    {
+      "path": "patterns/multi-element.md",
+      "blob": "68aab1c0ccfd08a535a59bc01b3d39ad4823dc72"
+    },
+    {
+      "path": "LICENSE",
+      "blob": "cf29711a87aa93532c1253aa71c8c9815938abe2"
+    }
+  ]
+}
