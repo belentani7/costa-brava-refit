@@ -25,3 +25,6 @@ The skills CLI is pinned to 1.10.1 and Impeccable's documented native installer 
 ## 2027.3 — Complete LottieFiles motion-design
 
 The complete MIT-licensed motion-design skill is bundled in both agent directories, including its 17 linked reference documents and license (19 files total per directory). The source manifest records all upstream blob hashes and the installer skips the bundled collection. Total: 26 distinct project-local skills (15 BELENTANI, eight GSAP, one Anthropic, one Superpowers, one LottieFiles). External collections not explicitly bundled remain uninstalled; do not treat the catalog as an installation receipt. Full Node, npm, browser and live deployment tests still require a working execution environment.
+
+## Universal Windows toolchain and branch policy
+See `toolkit/winget.json` and `docs/BRANCH-POLICY.md`. Inventory: `npm run toolkit:winget -- -Profile all`. Install selected missing tools: `npm run toolkit:winget -- -Profile development -Apply`. Existing tools are not reinstalled. `npm run test:branches` checks local branch names. Editorial Firebase sites deploy from `second` after the branch rename.

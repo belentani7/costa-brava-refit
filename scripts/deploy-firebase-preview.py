@@ -10,8 +10,8 @@ REPO = "belentani7/costa-brava-refit"
 TARGETS = {
     "catamaran-costa-brava-b7": ("main", "catamaran"),
     "despedidas-costa-brava-b7": ("main", "despedidas"),
-    "catamaran-editorial-b7": ("v7-editorial-alternative", "catamaran"),
-    "despedidas-editorial-b7": ("v7-editorial-alternative", "despedidas"),
+    "catamaran-editorial-b7": ("second", "catamaran"),
+    "despedidas-editorial-b7": ("second", "despedidas"),
 }
 LANGS = "es ca en fr de it pt nl pl cs ru".split()
 EXTS = {".html",".css",".js",".json",".webp",".svg",".txt",".xml",".png",".jpg",".jpeg",".avif"}

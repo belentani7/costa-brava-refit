@@ -31,7 +31,7 @@ else if(command==='skills'){
   const install=['--yes',cli,'add',item.source,'--skill',...item.selection,'--agent','codex','claude-code','cursor','github-copilot','--project','--audit','--no-config','--no-telemetry','--copy','--yes'];
   // For partially bundled collections, do not overwrite known project skill files.
   if(item.bundledSkills?.length&&item.selection.includes('*')){
-   console.log('MANUAL SELECTION REQUIRED',item.source,'already bundled',item.bundledSkills.join(', '));show(npx,list);continue;
+   install.splice(install.indexOf('--agent'),0,'--exclude',...item.bundledSkills);
   }
   if(item.installer==='impeccable'){
    const v='impeccable@'+catalog.cliVersions.impeccable;

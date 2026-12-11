@@ -3,3 +3,6 @@ Priorizar la recuperación sobre reescrituras; dos identidades distintas, Lloret
 
 ## Frontend toolkit
 Use the relevant project skills under `.agents/skills/` or `.claude/skills/`; one design direction and one runtime engine per capability. Read `toolkit/README.md` and `toolkit/catalog.json` before adding dependencies. External skills require audited project-local installation; optional profiles must not enter the static publish directory. Preserve the existing Google review indexing policy, Núria and booking workflows. Run `npm test` and visual checks before deployment.
+
+## Universal Git branches
+Follow `docs/BRANCH-POLICY.md`: main (canonical), second (optional), third (exceptional); maximum three. Reuse shared toolkit in main. Before branch changes verify unique history, protections, PRs and hosting.

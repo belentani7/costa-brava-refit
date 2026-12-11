@@ -15,7 +15,9 @@
     "toolkit:skills": "node scripts/toolkit.mjs skills",
     "toolkit:packages": "node scripts/toolkit.mjs packages",
     "test:toolkit": "node scripts/verify-toolkit.mjs",
-    "test:motion": "node scripts/verify-motion.mjs"
+    "test:motion": "node scripts/verify-motion.mjs",
+    "test:branches": "node scripts/verify-branches.mjs",
+    "toolkit:winget": "powershell -NoProfile -File scripts/toolkit-winget.ps1"
   },
   "engines": {
     "node": ">=22"
