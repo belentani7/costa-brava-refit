@@ -219,7 +219,18 @@
       "selection": [
         "*"
       ],
-      "note": "Official GSAP skills."
+      "note": "Official GSAP skills.",
+      "installedInRepository": true,
+      "installedSkills": [
+        "gsap-core",
+        "gsap-timeline",
+        "gsap-scrolltrigger",
+        "gsap-plugins",
+        "gsap-utils",
+        "gsap-react",
+        "gsap-performance",
+        "gsap-frameworks"
+      ]
     },
     {
       "source": "anthropics/skills",

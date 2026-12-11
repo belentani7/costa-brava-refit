@@ -22,6 +22,7 @@ if(command==='list'){
  console.log(JSON.stringify(catalog,null,2));
 }else if(command==='skills'){
  for(const item of catalog.skills){
+  if(item.installedInRepository){console.log('Bundled project skills:',item.source,item.installedSkills.join(', '));continue;}
   if(!safeSource.test(item.source)||!item.selection.every(x=>safeSkill.test(x)))throw new Error('Invalid source or skill');
   const list=['--yes','skills','add',item.source,'--list','--no-telemetry'];
   const install=['--yes','skills','add',item.source,'--skill',...item.selection,'--agent','codex','claude-code','cursor','github-copilot','--project','--audit','--no-telemetry','--copy','--yes'];

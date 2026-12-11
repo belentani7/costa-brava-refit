@@ -13,3 +13,7 @@
 - `npm run test:toolkit` — check catalog and local skill copies.
 
 No profile is copied into apps/ or published. Skills are instructions, not automatically executable website features. The curated awesome-frontend-skills and Codrops directories are discovery resources, not NPM packages. WordPress plugins are not installed in static Firebase sites. Existing live sites and billing are unchanged.
+
+## Official GSAP skill collection
+
+All eight MIT-licensed upstream GSAP skills are bundled intact in both agent discovery directories. Their original blob hashes and license are retained under toolkit/. The installer skips this bundled collection, avoiding duplicates. Other external collections remain configured but not installed.
