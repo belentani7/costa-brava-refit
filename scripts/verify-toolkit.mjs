@@ -14,3 +14,9 @@ assert.equal(upstream.files.length,8);
 assert.ok((await read('toolkit/licenses/gsap-skills-LICENSE.txt')).includes('MIT License'));
 for(const f of upstream.files){const path=f.name+'/SKILL.md';const original=await read('.agents/skills/'+path);assert.ok(original.includes('license: MIT'));assert.equal(await read('.claude/skills/'+path),original);}
 console.log('Eight official GSAP skills and license checked');
+
+import {createHash} from 'node:crypto';
+const verified=JSON.parse(await read('toolkit/verified-skills-source.json'));
+for(const f of verified){const p=f.name+'/'+f.dest;const a=await read('.agents/skills/'+p);assert.equal(await read('.claude/skills/'+p),a);const bytes=Buffer.from(a);assert.equal(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),f.blob);}
+assert.equal(c.cliVersions.skills,'1.10.1');assert.equal(c.cliVersions.impeccable,'4.13.8');
+console.log('Additional upstream skill files and pinned tools checked');

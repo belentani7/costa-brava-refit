@@ -17,3 +17,7 @@ No profile is copied into apps/ or published. Skills are instructions, not autom
 ## Official GSAP skill collection
 
 All eight MIT-licensed upstream GSAP skills are bundled intact in both agent discovery directories. Their original blob hashes and license are retained under toolkit/. The installer skips this bundled collection, avoiding duplicates. Other external collections remain configured but not installed.
+
+## 2027.2 repair
+
+The skills CLI is pinned to 1.10.1 and Impeccable's documented native installer to 4.13.8. The two additional upstream skills (Anthropic frontend-design and Superpowers verification-before-completion) are bundled with licenses and provenance; remaining collections are not claimed installed. Superpowers wildcard discovery must be reviewed to avoid reinstalling a bundled skill. Impeccable's installer is printed by default; execution requires `--include-impeccable` as it may install hooks. Packages now resolve exact versions individually, create lockfiles before installation, audit, and run npm ci with lifecycle scripts disabled. Independent failures are logged in toolkit/workspaces/last-packages.json instead of blocking every other package. Windows execution is still unverified due remote PowerShell preflight failure.
