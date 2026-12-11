@@ -7,3 +7,14 @@ The existing static site remains functional without the optional animation libra
 Agent skills are project-local, not installed into global agent clients. Additional NPM libraries are optional, not installed: colorjs.io, culori, @adobe/leonardo-contrast-colors, three, postprocessing, ogl, lenis, @playwright/test, @axe-core/playwright, lighthouse, sharp. Only add after compatibility, licensing and bundle-budget review. Do not combine Lenis with ScrollSmoother.
 
 QA pending: npm test, npm run build, node scripts/verify-motion.mjs, live browser reduced-motion/normal-motion screenshots, real booking and chat flows, Lighthouse and axe. The source syntax has been checked at authoring, no runtime browser results asserted. Firebase review redeployment blocked by PowerShell safety preflight; do not bypass it. Existing live URLs remain unchanged.
+
+## Persistent Firebase preview deployment
+
+`scripts/deploy-firebase-preview.py` reads the exact current remote GitHub branch trees, verifies Git blob hashes and review metadata, and limits deployment to the four pre-existing Firebase sites. It requires locally authenticated GitHub CLI and Google Cloud CLI. No JSON service-account key is needed. Dry-run is the default:
+
+```powershell
+python scripts/deploy-firebase-preview.py
+python scripts/deploy-firebase-preview.py --apply
+```
+
+The --apply option verifies disabled billing and refuses missing sites, then publishes only allowed static assets and reads back the live files. It does not publish PHP, booking records, production sitemaps or credentials. This new script is source-only until tested on the authorized PC; no successful cloud deployment is implied.
