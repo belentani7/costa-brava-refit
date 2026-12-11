@@ -1,0 +1,2 @@
+# Vercel deployment
+Two independent static projects: apps/catamaran and apps/despedidas. Framework Other; output directory "."; no dependency installation or build required. Preview only, Vercel Authentication enabled. Use a commercially permitted team/plan. Do not assign client domains until approved. PHP and WordPress plugin are for the existing hosting, not Vercel. No live availability or payments until operator configuration is confirmed.

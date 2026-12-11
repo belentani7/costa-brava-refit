@@ -1,0 +1,130 @@
+[
+  {
+    "brand": "catamaran",
+    "lang": "es",
+    "width": 390,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/catamaran/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/catamaran/es/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "catamaran",
+    "lang": "es",
+    "width": 1440,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/catamaran/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/catamaran/es/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "catamaran",
+    "lang": "ca",
+    "width": 390,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/catamaran/ca/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/catamaran/ca/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "catamaran",
+    "lang": "ca",
+    "width": 1440,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/catamaran/ca/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/catamaran/ca/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "catamaran",
+    "lang": "en",
+    "width": 390,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/catamaran/en/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/catamaran/en/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "catamaran",
+    "lang": "en",
+    "width": 1440,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/catamaran/en/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/catamaran/en/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "catamaran",
+    "lang": "ru",
+    "width": 390,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/catamaran/ru/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/catamaran/ru/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "catamaran",
+    "lang": "ru",
+    "width": 1440,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/catamaran/ru/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/catamaran/ru/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "despedidas",
+    "lang": "es",
+    "width": 390,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/despedidas/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/despedidas/es/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "despedidas",
+    "lang": "es",
+    "width": 1440,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/despedidas/es/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/despedidas/es/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "despedidas",
+    "lang": "ca",
+    "width": 390,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/despedidas/ca/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/despedidas/ca/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "despedidas",
+    "lang": "ca",
+    "width": 1440,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/despedidas/ca/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/despedidas/ca/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "despedidas",
+    "lang": "en",
+    "width": 390,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/despedidas/en/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/despedidas/en/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "despedidas",
+    "lang": "en",
+    "width": 1440,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/despedidas/en/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/despedidas/en/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "despedidas",
+    "lang": "ru",
+    "width": 390,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/despedidas/ru/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/despedidas/ru/index.html\", waiting until \"load\"\n",
+    "errors": []
+  },
+  {
+    "brand": "despedidas",
+    "lang": "ru",
+    "width": 1440,
+    "status": "fail",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://preview.invalid/apps/despedidas/ru/index.html\nCall log:\n  - navigating to \"https://preview.invalid/apps/despedidas/ru/index.html\", waiting until \"load\"\n",
+    "errors": []
+  }
+]

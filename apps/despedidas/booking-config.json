@@ -1,0 +1,36 @@
+{
+  "defaultUrl": "https://bluesailcostabrava.com/lloret/fiesta-barco/catamaran-compartido",
+  "services": {
+    "party": "https://bluesailcostabrava.com/lloret/fiesta-barco/catamaran-compartido",
+    "birthday": "https://bluesailcostabrava.com/lloret/fiesta-barco/catamaran-compartido",
+    "group": "https://bluesailcostabrava.com/lloret/catamaran/alquiler-privado/"
+  },
+  "whatsapp": "https://wa.me/34657852904",
+  "mode": "preview",
+  "source": "Published operator pages, checked 2026-12-11",
+  "provider": "operator",
+  "providers": {
+    "operator": {
+      "enabled": true,
+      "label": "Bluesail",
+      "defaultUrl": "https://bluesailcostabrava.com/lloret/fiesta-barco/catamaran-compartido",
+      "services": {
+        "party": "https://bluesailcostabrava.com/lloret/fiesta-barco/catamaran-compartido",
+        "birthday": "https://bluesailcostabrava.com/lloret/fiesta-barco/catamaran-compartido",
+        "group": "https://bluesailcostabrava.com/lloret/catamaran/alquiler-privado/"
+      }
+    },
+    "fareharbor": {
+      "enabled": false,
+      "label": "FareHarbor",
+      "defaultUrl": "",
+      "services": {}
+    },
+    "new-provider": {
+      "enabled": false,
+      "label": "Nuevo proveedor (pendiente de datos)",
+      "defaultUrl": "",
+      "services": {}
+    }
+  }
+}

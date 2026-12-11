@@ -1,0 +1,254 @@
+# locale|intent|natural queries separated by ~|answer
+es|greet|hola buenas~buenos dias~hey que tal|¡Hola! ¿Estás pensando en una excursión en catamarán o en organizar una celebración en Lloret? Cuéntame qué tienes en mente.
+es|price|cuanto cuesta~que precio tiene~tarifa por persona|Depende de la experiencia y la fecha. Prefiero no darte un precio incorrecto: puedes consultar la tarifa vigente con el operador. ¿Buscas una salida compartida o privada?
+es|availability|hay plazas~teneis disponibilidad~queda sitio mañana|No tengo acceso al calendario en directo. Puedes comprobar las plazas en el enlace del operador. ¿Para qué fecha y cuántas personas?
+es|booking|quiero reservar~como compro entradas~hacer una reserva|Claro. Puedes preparar una consulta aquí o ir al operador para reservar. Solo su confirmación garantiza la plaza.
+es|duration|cuanto dura~cuantas horas son~duracion excursion|La salida compartida se anuncia con una duración de cuatro horas. Confirma los horarios concretos con el operador.
+es|boarding|donde embarcamos~punto de encuentro~donde sale el barco|La salida compartida se anuncia desde Lloret de Mar. Para un alquiler privado, el embarque depende de la actividad. Comprueba el punto exacto antes de salir.
+es|private|barco privado~alquilar catamaran entero~solo nuestro grupo|Podéis consultar un alquiler privado para vuestro grupo. La capacidad, el punto de salida y el presupuesto deben confirmarse con el operador. ¿Cuántos sois?
+es|party|despedida soltero~fiesta barco~cumpleaños catamaran|¡Un plan de grupo en el mar! Podéis consultar las experiencias de celebración. Dime cuántas personas sois y la fecha aproximada.
+es|family|pueden ir niños~viaje en familia~llevar bebe|Antes de reservar, confirma con el operador las edades admitidas y los requisitos de seguridad de la actividad. Las condiciones pueden variar entre excursiones y fiestas.
+es|weather|si llueve~mal tiempo~mala mar|La navegación depende de las condiciones del mar y del criterio de la tripulación. Consulta las condiciones vigentes del operador; no puedo garantizar una salida.
+es|cancel|cancelar reserva~devolucion dinero~cambiar fecha|Las cancelaciones, los cambios y los reembolsos dependen de las condiciones de tu reserva. Contacta con el proveedor que emitió la confirmación.
+es|food|incluye comida~barbacoa bebidas~hay menu|Se anuncian experiencias con comida a bordo, pero el menú y las bebidas dependen de la actividad. Confirma las inclusiones antes de pagar.
+es|allergy|soy alergico~menu vegano~sin gluten|Si tienes una alergia o una necesidad alimentaria, consulta directamente al operador antes de reservar. No puedo garantizar que se pueda evitar la contaminación cruzada.
+es|access|silla de ruedas~movilidad reducida~embarque accesible|Conviene confirmar el acceso, la cubierta y el embarque con el operador según tus necesidades. No puedo garantizar accesibilidad sin esa confirmación.
+es|safety|chaleco salvavidas~seguridad barco~se puede nadar|Sigue siempre las instrucciones de la tripulación. Las actividades de baño dependen del mar y de la salida contratada; confirma los requisitos y el equipo con el operador.
+es|payment|pagar tarjeta~pago online~transferencia bancaria|Utiliza únicamente el canal de pago oficial del proveedor. No compartas datos de tarjeta ni bancarios por este chat.
+es|contact|hablar con persona~telefono contacto~whatsapp humano|Por supuesto. Puedes contactar directamente con el equipo mediante el enlace de contacto de la web. No puedo transferirte en directo desde aquí.
+es|thanks|muchas gracias~perfecto gracias~vale genial|¡De nada! Si tienes otra duda o quieres preparar una consulta, aquí estoy.
+es|complaint|quiero reclamar~mal servicio~problema con reserva|Siento que hayas tenido esa experiencia. Contacta con el proveedor indicando la referencia de tu reserva por su canal oficial, sin enviar datos sensibles aquí.
+es|bring|que llevar~ropa para barco~toalla protector solar|Como orientación general, lleva protección solar, agua, ropa cómoda y toalla si hay baño. Consulta las normas específicas de tu actividad.
+es|group|somos un grupo~cuantas personas caben~grupo grande|Podemos preparar una consulta de grupo. La capacidad disponible depende de la embarcación y la fecha. ¿Cuántos sois y cuándo queréis venir?
+es|identity|eres humano~eres un robot~quien eres|Soy Núria, la asistente virtual de la web. Puedo ayudarte a preparar tu visita, pero no soy una persona ni tengo acceso directo a las reservas.
+es|fallback|~|No estoy segura de haber entendido bien. ¿Tu duda es sobre precios, reservas, embarque, experiencias o algo distinto?
+ca|greet|hola bones~bon dia~ei que tal|Hola! Busques una excursió en catamarà o una celebració a Lloret? Explica'm què tens al cap.
+ca|price|quant costa~quin preu te~tarifa per persona|Depèn de l'experiència i la data. Prefereixo no donar-te un preu incorrecte. Consulta la tarifa vigent amb l'operador. Busques una sortida compartida o privada?
+ca|availability|hi ha places~teniu disponibilitat~queda lloc dema|No tinc accés al calendari en directe. Pots comprovar les places amb l'operador. Per a quina data i quantes persones?
+ca|booking|vull reservar~com compro entrades~fer una reserva|Pots preparar una consulta aquí o anar a l'operador per reservar. Només la seva confirmació garanteix la plaça.
+ca|duration|quant dura~quantes hores~durada excursio|La sortida compartida s'anuncia amb una durada de quatre hores. Confirma l'horari amb l'operador.
+ca|boarding|on embarquem~punt de trobada~d on surt el vaixell|La sortida compartida s'anuncia des de Lloret de Mar. Per a lloguers privats, l'embarcament depèn de l'activitat. Comprova el punt exacte.
+ca|private|vaixell privat~llogar catamara sencer~nomes nostre grup|Podeu consultar un lloguer privat. Cal confirmar la capacitat, l'embarcament i el pressupost amb l'operador. Quants sou?
+ca|party|comiat de solter~festa vaixell~aniversari catamara|Un bon pla de grup al mar! Podeu consultar les celebracions. Quantes persones sou i quina data us interessa?
+ca|family|poden venir nens~viatge amb familia~portar nado|Confirma amb l'operador les edats admeses i els requisits de seguretat. Poden variar segons l'activitat.
+ca|weather|si plou~mal temps~mala mar|La navegació depèn de l'estat de la mar i de la tripulació. Consulta les condicions vigents amb l'operador.
+ca|cancel|cancel lar reserva~retorn diners~canviar data|Els canvis i reemborsaments depenen de les condicions de la reserva. Contacta amb qui va emetre la confirmació.
+ca|food|inclou menjar~barbacoa begudes~hi ha menu|Hi ha experiències anunciades amb menjar a bord. Confirma el menú i les begudes incloses abans de pagar.
+ca|allergy|soc allergic~menu vegà~sense gluten|Consulta directament les al·lèrgies i necessitats alimentàries amb l'operador. No puc garantir que no hi hagi contaminació creuada.
+ca|access|cadira de rodes~mobilitat reduida~embarcament accessible|Confirma l'accés, la coberta i l'embarcament amb l'operador segons les teves necessitats.
+ca|safety|armilla salvavides~seguretat vaixell~podem nedar|Segueix les instruccions de la tripulació. El bany depèn del mar i de l'activitat. Confirma els requisits i l'equip.
+ca|payment|pagar targeta~pagament en linia~transferencia bancaria|Utilitza només el canal oficial de pagament. No comparteixis dades bancàries ni de targeta al xat.
+ca|contact|parlar amb persona~telefon contacte~whatsapp huma|Pots contactar directament amb l'equip mitjançant el contacte de la web. No puc transferir-te en directe.
+ca|thanks|moltes gracies~perfecte gracies~genial merci|De res! Si tens cap altre dubte, soc aquí.
+ca|complaint|vull reclamar~mal servei~problema reserva|Em sap greu. Contacta amb el proveïdor pel canal oficial amb la referència de reserva, sense compartir dades sensibles aquí.
+ca|bring|que cal portar~roba vaixell~tovallola crema solar|Com a orientació, porta protecció solar, aigua, roba còmoda i tovallola si hi ha bany. Consulta les normes de l'activitat.
+ca|group|som un grup~quantes persones hi caben~grup gran|Podem preparar una consulta de grup. La capacitat depèn de la data i l'embarcació. Quants sou i quan voleu venir?
+ca|identity|ets huma~ets robot~qui ets|Soc Núria, l'assistent virtual del web. No soc una persona ni tinc accés directe a les reserves.
+ca|fallback|~|No estic segura d'haver-ho entès. El dubte és sobre preus, reserves, embarcament o experiències?
+en|greet|hello there~good morning~hey how are you|Hi! Are you thinking of a catamaran trip or a celebration in Lloret? Tell me what you have in mind.
+en|price|how much does it cost~price per person~what are your rates|It depends on the trip and date. I don't want to give you an incorrect price, so check the operator's current rate. Are you looking for a shared or private trip?
+en|availability|any spaces left~is there availability~do you have spots tomorrow|I don't have access to live availability. You can check with the operator. What date and how many people?
+en|booking|how do i book~buy tickets~make a reservation|You can prepare an enquiry here or book with the operator. Only their confirmation secures your place.
+en|duration|how long is it~how many hours~trip duration|The shared trip is advertised as four hours. Please confirm the actual schedule with the operator.
+en|boarding|where do we board~meeting point~where does the boat leave from|The shared trip is advertised from Lloret de Mar. Private departures depend on the activity. Check your exact meeting point before leaving.
+en|private|private boat~hire whole catamaran~charter for our group|You can enquire about a private charter. The operator needs to confirm capacity, departure point and price. How many are you?
+en|party|stag do~hen party~boat birthday celebration|A celebration at sea sounds like a great group plan! You can enquire about the party experiences. How many people and what date?
+en|family|can kids come~family trip~bring a baby|Check age restrictions and safety requirements with the operator before booking. These can differ between family trips and parties.
+en|weather|what if it rains~bad weather~rough sea|Trips depend on sea conditions and the crew's judgement. Check the operator's current terms; I can't guarantee a departure.
+en|cancel|cancel booking~money refund~change date|Changes, cancellations and refunds depend on your booking terms. Contact the provider that issued your confirmation.
+en|food|is food included~barbecue drinks~what is the menu|Some experiences advertise food on board. Check the exact menu and included drinks with the operator before paying.
+en|allergy|food allergy~vegan menu~gluten free|Please check any allergy or dietary requirement directly with the operator before booking. I can't guarantee that cross-contact can be avoided.
+en|access|wheelchair access~reduced mobility~accessible boarding|Please confirm access, deck facilities and boarding with the operator for your specific needs.
+en|safety|life jacket~boat safety~can we swim|Always follow the crew's instructions. Swimming depends on sea conditions and the activity. Confirm equipment and requirements with the operator.
+en|payment|pay by card~online payment~bank transfer|Only use the provider's official payment channel. Don't share card or bank details in this chat.
+en|contact|talk to a human~contact phone number~whatsapp agent|Of course. Use the website's contact link to reach the team. I can't transfer you to a live agent here.
+en|thanks|thank you~thanks a lot~great cheers|You're welcome! I'm here if you have another question or want to prepare an enquiry.
+en|complaint|make a complaint~bad service~problem with booking|I'm sorry to hear that. Contact the provider through their official channel with your booking reference, without sharing sensitive details here.
+en|bring|what should i bring~boat clothes~towel sunscreen|As a general guide, bring sun protection, water, comfortable clothes and a towel if swimming. Check your activity's specific rules.
+en|group|we are a group~how many people fit~large group|We can prepare a group enquiry. Capacity depends on the boat and date. How many people and when would you like to come?
+en|identity|are you human~are you a bot~who are you|I'm Núria, the website's virtual assistant. I'm not a person and don't have direct access to bookings.
+en|fallback|~|I'm not sure I understood. Is your question about prices, bookings, boarding, experiences or something else?
+fr|greet|bonjour salut~bonsoir~coucou ca va|Bonjour ! Vous cherchez une excursion en catamaran ou une fête à Lloret ? Racontez-moi votre projet.
+fr|price|combien ca coute~prix par personne~quel tarif|Cela dépend de la sortie et de la date. Pour éviter un prix erroné, consultez le tarif actuel de l'opérateur. Sortie partagée ou privée ?
+fr|availability|reste des places~avez vous disponibilite~places demain|Je n'ai pas accès aux disponibilités en direct. Vérifiez auprès de l'opérateur. Pour quelle date et combien de personnes ?
+fr|booking|comment reserver~acheter billets~faire une reservation|Vous pouvez préparer une demande ici ou réserver auprès de l'opérateur. Seule sa confirmation garantit votre place.
+fr|duration|combien de temps~combien d heures~duree excursion|La sortie partagée est annoncée pour quatre heures. Confirmez les horaires auprès de l'opérateur.
+fr|boarding|ou embarquer~point de rendez vous~depart du bateau|La sortie partagée est annoncée depuis Lloret de Mar. Pour une sortie privée, le départ dépend de l'activité. Vérifiez le point exact.
+fr|private|bateau prive~louer catamaran entier~privatiser bateau|Vous pouvez demander une sortie privée. Capacité, départ et devis sont à confirmer auprès de l'opérateur. Combien êtes-vous ?
+fr|party|enterrement vie garcon~enterrement vie jeune fille~fete bateau|Une fête en mer, quelle bonne idée ! Vous pouvez demander les options de groupe. Combien de personnes et à quelle date ?
+fr|family|enfants acceptes~sortie famille~emmener bebe|Vérifiez les âges autorisés et les règles de sécurité auprès de l'opérateur avant de réserver.
+fr|weather|s il pleut~mauvais temps~mer agitee|La navigation dépend de l'état de la mer et de l'équipage. Consultez les conditions actuelles de l'opérateur.
+fr|cancel|annuler reservation~remboursement~changer date|Les modifications et remboursements dépendent des conditions de réservation. Contactez le fournisseur ayant émis la confirmation.
+fr|food|repas inclus~barbecue boissons~quel menu|Certaines sorties annoncent un repas à bord. Vérifiez le menu et les boissons incluses avant de payer.
+fr|allergy|allergie alimentaire~menu vegan~sans gluten|Vérifiez directement vos besoins alimentaires auprès de l'opérateur. Je ne peux pas garantir l'absence de contamination croisée.
+fr|access|fauteuil roulant~mobilite reduite~embarquement accessible|Confirmez l'accès, le pont et l'embarquement auprès de l'opérateur selon vos besoins.
+fr|safety|gilet sauvetage~securite bateau~peut on se baigner|Suivez les consignes de l'équipage. La baignade dépend de la mer et de l'activité. Confirmez les équipements et conditions.
+fr|payment|payer carte~paiement en ligne~virement bancaire|Utilisez uniquement le canal officiel de paiement. Ne partagez pas de données bancaires dans ce chat.
+fr|contact|parler a une personne~numero telephone~contact whatsapp|Vous pouvez joindre l'équipe via le lien de contact du site. Je ne peux pas vous transférer en direct.
+fr|thanks|merci beaucoup~super merci~parfait merci|Avec plaisir ! Je suis là si vous avez une autre question.
+fr|complaint|faire reclamation~mauvais service~probleme reservation|Je suis désolée. Contactez le fournisseur via son canal officiel avec votre référence, sans partager de données sensibles ici.
+fr|bring|quoi apporter~tenue bateau~serviette creme solaire|Prévoyez une protection solaire, de l'eau, des vêtements confortables et une serviette si baignade. Vérifiez les règles de l'activité.
+fr|group|nous sommes un groupe~combien de personnes~grand groupe|Nous pouvons préparer une demande de groupe. La capacité dépend du bateau et de la date. Combien êtes-vous et quand ?
+fr|identity|etes vous humain~vous etes robot~qui etes vous|Je suis Núria, l'assistante virtuelle du site. Je ne suis pas une personne et n'ai pas accès directement aux réservations.
+fr|fallback|~|Je ne suis pas sûre d'avoir compris. Votre question concerne les prix, les réservations, l'embarquement ou les excursions ?
+de|greet|hallo guten tag~guten morgen~hi wie gehts|Hallo! Möchtest du einen Katamaranausflug oder eine Feier in Lloret planen? Erzähl mir davon.
+de|price|wie viel kostet~preis pro person~welche preise|Das hängt von Ausflug und Datum ab. Bitte prüfe den aktuellen Preis beim Anbieter. Suchst du eine gemeinsame oder private Fahrt?
+de|availability|noch platze frei~gibt es verfugbarkeit~morgen freie platze|Ich habe keinen Zugriff auf Live-Verfügbarkeiten. Bitte prüfe sie beim Anbieter. Für welches Datum und wie viele Personen?
+de|booking|wie buchen~tickets kaufen~reservierung machen|Du kannst hier eine Anfrage vorbereiten oder beim Anbieter buchen. Nur dessen Bestätigung sichert deinen Platz.
+de|duration|wie lange dauert~wie viele stunden~dauer ausflug|Die gemeinsame Fahrt wird mit vier Stunden angegeben. Bitte bestätige die Zeiten beim Anbieter.
+de|boarding|wo einsteigen~treffpunkt~wo fahrt das boot ab|Die gemeinsame Fahrt wird ab Lloret de Mar angeboten. Bei privaten Fahrten hängt der Abfahrtsort vom Angebot ab. Prüfe den genauen Treffpunkt.
+de|private|privates boot~ganzen katamaran mieten~boot chartern|Du kannst eine private Fahrt anfragen. Kapazität, Abfahrt und Preis müssen bestätigt werden. Wie viele seid ihr?
+de|party|junggesellenabschied~bootsparty~geburtstag auf boot|Eine Feier auf dem Meer! Frage nach den Gruppenangeboten. Wie viele seid ihr und an welchem Datum?
+de|family|durfen kinder mit~familienausflug~baby mitnehmen|Bitte kläre die Altersgrenzen und Sicherheitsanforderungen vor der Buchung mit dem Anbieter.
+de|weather|wenn es regnet~schlechtes wetter~raue see|Die Fahrt hängt vom Seegang und der Entscheidung der Crew ab. Prüfe die aktuellen Bedingungen beim Anbieter.
+de|cancel|buchung stornieren~geld zuruck~datum andern|Änderungen und Erstattungen hängen von deinen Buchungsbedingungen ab. Wende dich an den Anbieter, der die Buchung bestätigt hat.
+de|food|essen inklusive~grillen getranke~welches menu|Bei einigen Fahrten wird Essen an Bord angeboten. Bitte prüfe das Menü und die enthaltenen Getränke vor der Zahlung.
+de|allergy|lebensmittelallergie~veganes menu~glutenfrei|Kläre Allergien und Ernährungswünsche direkt mit dem Anbieter. Ich kann Kreuzkontaminationen nicht ausschließen.
+de|access|rollstuhl~eingeschrankte mobilitat~barrierefreier einstieg|Bitte kläre den Zugang, die Decks und das Einsteigen entsprechend deinen Bedürfnissen mit dem Anbieter.
+de|safety|rettungsweste~bootsicherheit~darf man schwimmen|Folge stets den Anweisungen der Crew. Schwimmen hängt vom Seegang und dem Ausflug ab. Kläre Ausrüstung und Voraussetzungen.
+de|payment|mit karte zahlen~online zahlung~uberweisung|Nutze nur den offiziellen Zahlungskanal des Anbieters. Teile keine Karten- oder Bankdaten im Chat.
+de|contact|mit mensch sprechen~telefonnummer kontakt~whatsapp mitarbeiter|Du erreichst das Team über den Kontaktlink der Website. Ich kann dich hier nicht live weiterleiten.
+de|thanks|vielen dank~super danke~perfekt danke|Gern geschehen! Wenn du noch eine Frage hast, bin ich hier.
+de|complaint|beschwerde einreichen~schlechter service~problem buchung|Das tut mir leid. Kontaktiere den Anbieter über seinen offiziellen Kanal mit deiner Buchungsreferenz, ohne sensible Daten hier zu teilen.
+de|bring|was mitbringen~kleidung boot~handtuch sonnencreme|Als Orientierung: Sonnenschutz, Wasser, bequeme Kleidung und beim Baden ein Handtuch. Beachte die Regeln des Ausflugs.
+de|group|wir sind eine gruppe~wie viele personen passen~grosse gruppe|Wir können eine Gruppenanfrage vorbereiten. Die Kapazität hängt vom Boot und Datum ab. Wie viele seid ihr und wann?
+de|identity|bist du mensch~bist du ein bot~wer bist du|Ich bin Núria, die virtuelle Assistentin der Website. Ich bin kein Mensch und habe keinen direkten Buchungszugriff.
+de|fallback|~|Ich bin nicht sicher, ob ich dich richtig verstanden habe. Geht es um Preise, Buchungen, Abfahrt oder Ausflüge?
+it|greet|ciao buongiorno~salve~buonasera|Ciao! Cerchi una gita in catamarano o una festa a Lloret? Raccontami cosa hai in mente.
+it|price|quanto costa~prezzo a persona~quali sono le tariffe|Il prezzo dipende dall'attività e dalla data. Verifica la tariffa con l'operatore. Preferisci un'uscita condivisa o privata?
+it|availability|ci sono posti~disponibilita domani~posti liberi|Non vedo la disponibilità in tempo reale. Controlla con l'operatore. Per quale data e quante persone?
+it|booking|voglio prenotare~comprare biglietti~fare una prenotazione|Puoi preparare una richiesta o prenotare presso l'operatore. Solo la sua conferma garantisce il posto.
+it|duration|quanto dura~quante ore~durata escursione|L'escursione condivisa è pubblicizzata come di quattro ore. Verifica gli orari con l'operatore.
+it|boarding|dove ci imbarchiamo~punto di incontro~da dove parte la barca|L'uscita condivisa è pubblicizzata da Lloret de Mar. Per le uscite private verifica il punto esatto con l'operatore.
+it|private|barca privata~noleggiare catamarano~solo il nostro gruppo|Potete richiedere un noleggio privato. Capienza, partenza e prezzo vanno confermati. Quanti siete?
+it|party|addio al celibato~festa in barca~compleanno catamarano|Una festa in mare! Quante persone siete e per quale data?
+it|family|possono venire bambini~gita in famiglia~portare neonato|Verifica con l'operatore le età ammesse e i requisiti di sicurezza dell'attività.
+it|weather|se piove~maltempo~mare mosso|La navigazione dipende dal mare e dalle decisioni dell'equipaggio. Verifica le condizioni con l'operatore.
+it|cancel|annullare prenotazione~rimborso soldi~cambiare data|Modifiche e rimborsi dipendono dalle condizioni della prenotazione. Contatta chi l'ha emessa.
+it|food|cibo incluso~barbecue bevande~menu a bordo|Alcune esperienze prevedono cibo a bordo. Verifica menu e bevande inclusi prima di pagare.
+it|allergy|sono allergico~menu vegano~senza glutine|Contatta l'operatore prima di prenotare. Non posso garantire l'assenza di contaminazione incrociata.
+it|access|sedia a rotelle~mobilita ridotta~imbarco accessibile|Verifica direttamente accesso, imbarco e coperta in base alle tue esigenze.
+it|safety|giubbotto salvagente~sicurezza barca~si puo nuotare|Segui le istruzioni dell'equipaggio. Il bagno dipende dal mare e dall'attività. Verifica i requisiti.
+it|payment|pagare carta~pagamento online~bonifico bancario|Usa solo il pagamento ufficiale. Non condividere dati bancari o della carta in chat.
+it|contact|parlare con persona~numero telefono~contatto whatsapp|Puoi contattare il team tramite il sito. Non posso trasferirti in diretta.
+it|thanks|grazie mille~perfetto grazie~ottimo grazie|Di nulla! Sono qui se hai altre domande.
+it|complaint|fare reclamo~servizio pessimo~problema prenotazione|Mi dispiace. Contatta l'operatore tramite il canale ufficiale con il riferimento, senza dati sensibili in chat.
+it|bring|cosa portare~vestiti barca~asciugamano crema solare|Porta protezione solare, acqua, vestiti comodi e asciugamano se è previsto il bagno.
+it|group|siamo un gruppo~quante persone entrano~gruppo grande|Possiamo preparare una richiesta di gruppo. La capienza dipende da barca e data. Quanti siete e quando?
+it|identity|sei umano~sei un robot~chi sei|Sono Núria, l'assistente virtuale del sito, non una persona. Non vedo le prenotazioni in tempo reale.
+it|fallback|~|Non sono sicura di aver capito. Intendi prezzi, prenotazioni, imbarco o esperienze?
+pt|greet|ola tudo bem~bom dia~oi boa tarde|Olá! Está a pensar num passeio de catamarã ou numa festa em Lloret? Conte-me o que procura.
+pt|price|quanto custa~preco por pessoa~qual o valor|O preço depende da atividade e da data. Consulte a tarifa atual com o operador. Prefere um passeio partilhado ou privado?
+pt|availability|tem vagas~ha disponibilidade~tem lugar amanha|Não tenho acesso às vagas em tempo real. Confirme com o operador. Para que data e quantas pessoas?
+pt|booking|quero reservar~comprar bilhetes~fazer reserva|Pode preparar um pedido ou reservar com o operador. Só a confirmação dele garante o lugar.
+pt|duration|quanto tempo dura~quantas horas~duracao passeio|O passeio partilhado é anunciado com quatro horas. Confirme os horários com o operador.
+pt|boarding|onde embarcamos~ponto de encontro~de onde sai o barco|O passeio partilhado é anunciado a partir de Lloret de Mar. Para aluguer privado confirme o ponto exato com o operador.
+pt|private|barco privado~alugar catamara inteiro~so nosso grupo|Podem pedir um aluguer privado. O operador deve confirmar lotação, embarque e orçamento. Quantas pessoas são?
+pt|party|despedida de solteiro~festa no barco~aniversario catamara|Uma festa no mar! Quantas pessoas são e para que data?
+pt|family|criancas podem ir~passeio em familia~levar bebe|Confirme as idades permitidas e os requisitos de segurança da atividade com o operador.
+pt|weather|se chover~mau tempo~mar agitado|A navegação depende do mar e da tripulação. Consulte as condições atuais com o operador.
+pt|cancel|cancelar reserva~devolucao dinheiro~alterar data|Alterações e reembolsos dependem das condições da reserva. Contacte quem emitiu a confirmação.
+pt|food|comida incluida~churrasco bebidas~tem menu|Há experiências anunciadas com comida a bordo. Confirme o menu e as bebidas antes de pagar.
+pt|allergy|tenho alergia~menu vegano~sem gluten|Consulte o operador antes de reservar. Não posso garantir ausência de contaminação cruzada.
+pt|access|cadeira de rodas~mobilidade reduzida~embarque acessivel|Confirme diretamente as condições de acesso, embarque e circulação a bordo.
+pt|safety|colete salva vidas~seguranca barco~pode nadar|Siga as instruções da tripulação. O banho depende do mar e da atividade. Confirme os requisitos.
+pt|payment|pagar cartao~pagamento online~transferencia bancaria|Use apenas o canal oficial de pagamento. Não partilhe dados bancários ou de cartão no chat.
+pt|contact|falar com pessoa~telefone contato~whatsapp atendente|Pode contactar a equipa pelo site. Não consigo transferir a conversa em direto.
+pt|thanks|muito obrigado~obrigada valeu~perfeito obrigado|De nada! Se tiver mais dúvidas, estou aqui.
+pt|complaint|quero reclamar~mau atendimento~problema reserva|Lamento. Contacte o operador pelo canal oficial com a referência, sem partilhar dados sensíveis aqui.
+pt|bring|o que levar~roupa barco~toalha protetor solar|Leve proteção solar, água, roupa confortável e toalha se houver banho. Consulte as regras da atividade.
+pt|group|somos um grupo~quantas pessoas cabem~grupo grande|Podemos preparar uma consulta de grupo. A capacidade depende do barco e da data. Quantos são e quando?
+pt|identity|voce e humano~es um robo~quem es|Sou Núria, assistente virtual do site. Não sou uma pessoa nem tenho acesso direto às reservas.
+pt|fallback|~|Não tenho certeza se entendi. A dúvida é sobre preços, reservas, embarque ou experiências?
+nl|greet|hallo goedemorgen~hoi~goedenavond|Hoi! Zoek je een catamarantocht of een feest in Lloret? Vertel wat je in gedachten hebt.
+nl|price|hoeveel kost het~prijs per persoon~wat zijn de tarieven|De prijs hangt af van de tocht en datum. Vraag het actuele tarief aan de aanbieder. Gedeeld of privé?
+nl|availability|zijn er plaatsen~beschikbaarheid morgen~nog plek|Ik zie geen actuele beschikbaarheid. Controleer die bij de aanbieder. Welke datum en hoeveel personen?
+nl|booking|ik wil boeken~tickets kopen~reservering maken|Je kunt een aanvraag voorbereiden of bij de aanbieder boeken. Alleen diens bevestiging garandeert een plek.
+nl|duration|hoe lang duurt het~hoeveel uur~duur excursie|De gedeelde tocht wordt als vier uur aangeboden. Controleer de tijden bij de aanbieder.
+nl|boarding|waar stappen we op~ontmoetingspunt~waar vertrekt de boot|De gedeelde tocht wordt vanuit Lloret de Mar aangeboden. Controleer bij privéverhuur het exacte vertrekpunt.
+nl|private|prive boot~hele catamaran huren~alleen onze groep|Je kunt privéverhuur aanvragen. Capaciteit, vertrekpunt en prijs moeten worden bevestigd. Hoeveel personen?
+nl|party|vrijgezellenfeest~feest op boot~verjaardag catamaran|Een feest op zee! Met hoeveel personen en op welke datum?
+nl|family|mogen kinderen mee~gezinsuitje~baby meenemen|Controleer de toegestane leeftijden en veiligheidsvoorwaarden bij de aanbieder.
+nl|weather|als het regent~slecht weer~ruwe zee|De vaart hangt af van zee en bemanning. Controleer de voorwaarden bij de aanbieder.
+nl|cancel|boeking annuleren~geld terug~datum wijzigen|Wijzigingen en terugbetalingen hangen af van je boekingsvoorwaarden. Neem contact op met de aanbieder.
+nl|food|eten inbegrepen~barbecue drankjes~menu aan boord|Bij sommige tochten wordt eten aangeboden. Controleer het menu en de inbegrepen drankjes vóór betaling.
+nl|allergy|ik ben allergisch~vegan menu~glutenvrij|Overleg met de aanbieder voor je boekt. Ik kan geen afwezigheid van kruisbesmetting garanderen.
+nl|access|rolstoel~beperkte mobiliteit~toegankelijke opstap|Controleer de toegang, opstap en het dek rechtstreeks bij de aanbieder.
+nl|safety|reddingsvest~veiligheid boot~kunnen we zwemmen|Volg de instructies van de bemanning. Zwemmen hangt af van de zee en de activiteit.
+nl|payment|betalen met kaart~online betalen~bankoverschrijving|Gebruik alleen het officiële betaalkanaal. Deel geen bank- of kaartgegevens in de chat.
+nl|contact|mens spreken~telefoonnummer contact~whatsapp medewerker|Je kunt het team bereiken via de contactlink op de site. Ik kan je niet live doorverbinden.
+nl|thanks|hartelijk dank~bedankt~super bedankt|Graag gedaan! Ik ben er als je nog vragen hebt.
+nl|complaint|klacht indienen~slechte service~probleem boeking|Wat vervelend. Neem contact op via het officiële kanaal met je boekingsreferentie, zonder gevoelige gegevens hier.
+nl|bring|wat meenemen~kleding boot~handdoek zonnebrand|Neem zonnebescherming, water, comfortabele kleding en bij zwemmen een handdoek mee.
+nl|group|we zijn een groep~hoeveel personen passen~grote groep|We kunnen een groepsaanvraag voorbereiden. Capaciteit hangt af van boot en datum. Hoeveel personen en wanneer?
+nl|identity|ben je mens~ben je robot~wie ben je|Ik ben Núria, de virtuele assistent. Ik ben geen mens en heb geen directe toegang tot boekingen.
+nl|fallback|~|Ik weet niet zeker of ik het begrijp. Gaat het om prijzen, boeken, opstappen of activiteiten?
+pl|greet|czesc dzien dobry~hej~dobry wieczor|Cześć! Szukasz rejsu katamaranem czy imprezy w Lloret? Opowiedz, co planujesz.
+pl|price|ile kosztuje~cena za osobe~jaka cena|Cena zależy od rejsu i terminu. Sprawdź aktualną cenę u organizatora. Rejs wspólny czy prywatny?
+pl|availability|czy sa miejsca~dostepnosc jutro~wolne miejsca|Nie mam dostępu do dostępności na żywo. Sprawdź u organizatora. Jaki termin i ile osób?
+pl|booking|chce zarezerwowac~kupic bilety~zrobic rezerwacje|Możesz przygotować zapytanie lub zarezerwować u organizatora. Tylko jego potwierdzenie gwarantuje miejsce.
+pl|duration|ile trwa~ile godzin~czas rejsu|Rejs wspólny jest reklamowany jako czterogodzinny. Potwierdź godziny u organizatora.
+pl|boarding|gdzie wsiadamy~miejsce spotkania~skad wyplywa lodz|Rejs wspólny jest reklamowany z Lloret de Mar. Przy wynajmie prywatnym potwierdź dokładne miejsce.
+pl|private|prywatna lodz~wynajac caly katamaran~tylko nasza grupa|Możecie zapytać o prywatny wynajem. Organizator potwierdzi pojemność, miejsce i cenę. Ile osób?
+pl|party|wieczor kawalerski~wieczor panienski~impreza na lodzi|Impreza na morzu! Ile osób i jaki termin?
+pl|family|czy dzieci moga~wycieczka rodzinna~zabrac niemowle|Potwierdź ograniczenia wiekowe i zasady bezpieczeństwa u organizatora.
+pl|weather|jesli pada~zla pogoda~wzburzone morze|Rejs zależy od warunków na morzu i decyzji załogi. Sprawdź aktualne warunki u organizatora.
+pl|cancel|anulowac rezerwacje~zwrot pieniedzy~zmienic date|Zmiany i zwroty zależą od warunków rezerwacji. Skontaktuj się z wystawcą potwierdzenia.
+pl|food|jedzenie w cenie~grill napoje~menu na pokladzie|Niektóre rejsy oferują posiłki. Potwierdź menu i napoje przed płatnością.
+pl|allergy|mam alergie~menu weganskie~bez glutenu|Skonsultuj alergie z organizatorem przed rezerwacją. Nie mogę zagwarantować braku zanieczyszczenia krzyżowego.
+pl|access|wozek inwalidzki~ograniczona mobilnosc~dostepne wejscie|Potwierdź dostęp, wejście i warunki na pokładzie bezpośrednio u organizatora.
+pl|safety|kamizelka ratunkowa~bezpieczenstwo lodzi~czy mozna plywac|Przestrzegaj poleceń załogi. Kąpiel zależy od morza i rodzaju rejsu.
+pl|payment|platnosc karta~platnosc online~przelew bankowy|Korzystaj wyłącznie z oficjalnego kanału płatności. Nie udostępniaj danych karty ani banku na czacie.
+pl|contact|rozmowa z czlowiekiem~numer telefonu~kontakt whatsapp|Skontaktuj się z zespołem przez link na stronie. Nie mogę przekierować rozmowy na żywo.
+pl|thanks|dziekuje bardzo~dzieki~super dziekuje|Nie ma za co! Jeśli masz pytania, jestem tutaj.
+pl|complaint|zlozyc reklamacje~zla obsluga~problem rezerwacja|Przykro mi. Skontaktuj się z organizatorem oficjalnym kanałem, podając numer rezerwacji, bez danych wrażliwych tutaj.
+pl|bring|co zabrac~ubranie na lodz~recznik krem sloneczny|Zabierz ochronę przeciwsłoneczną, wodę, wygodne ubranie i ręcznik, jeśli planowana jest kąpiel.
+pl|group|jestesmy grupa~ile osob sie miesci~duza grupa|Możemy przygotować zapytanie grupowe. Pojemność zależy od łodzi i daty. Ile osób i kiedy?
+pl|identity|czy jestes czlowiekiem~czy jestes robotem~kim jestes|Jestem Núria, wirtualna asystentka strony. Nie jestem człowiekiem i nie widzę rezerwacji na żywo.
+pl|fallback|~|Nie mam pewności, czy dobrze rozumiem. Chodzi o ceny, rezerwacje, wejście na pokład czy rejsy?
+cs|greet|ahoj dobry den~cau~dobry vecer|Dobrý den! Hledáte výlet katamaránem nebo oslavu v Lloretu? Co máte na mysli?
+cs|price|kolik to stoji~cena za osobu~jaka je cena|Cena závisí na výletu a datu. Aktuální cenu ověřte u provozovatele. Sdílený nebo soukromý výlet?
+cs|availability|jsou volna mista~dostupnost zitra~mate misto|Nemám živé údaje o dostupnosti. Ověřte je u provozovatele. Jaké datum a kolik osob?
+cs|booking|chci rezervovat~koupit listky~udelat rezervaci|Můžete připravit poptávku nebo rezervovat u provozovatele. Místo zaručuje jen jeho potvrzení.
+cs|duration|jak dlouho trva~kolik hodin~delka vyletu|Sdílený výlet je inzerován na čtyři hodiny. Časy ověřte u provozovatele.
+cs|boarding|kde nastupujeme~misto setkani~odkud vyplouva lod|Sdílený výlet je inzerován z Lloret de Mar. U soukromých výletů ověřte přesné místo nástupu.
+cs|private|soukroma lod~pronajmout cely katamaran~jen nase skupina|Můžete poptat soukromý pronájem. Kapacitu, místo a cenu musí potvrdit provozovatel. Kolik vás je?
+cs|party|rozlucka se svobodou~party na lodi~narozeniny katamaran|Oslava na moři! Kolik vás je a jaký termín?
+cs|family|mohou deti~rodinny vylet~vzit miminko|Ověřte povolený věk a bezpečnostní požadavky u provozovatele.
+cs|weather|kdyz prsi~spatne pocasi~rozbourene more|Plavba závisí na stavu moře a rozhodnutí posádky. Ověřte podmínky u provozovatele.
+cs|cancel|zrusit rezervaci~vraceni penez~zmenit datum|Změny a vrácení peněz závisí na podmínkách rezervace. Kontaktujte jejího vystavitele.
+cs|food|jidlo v cene~grilovani napoje~menu na palube|Některé výlety nabízejí jídlo. Ověřte menu a nápoje před platbou.
+cs|allergy|mam alergii~veganske menu~bez lepku|Před rezervací se poraďte s provozovatelem. Nemohu zaručit vyloučení křížové kontaminace.
+cs|access|invalidni vozik~omezena pohyblivost~bezbarierovy nastup|Ověřte přístup, nástup a palubu přímo u provozovatele.
+cs|safety|zachranna vesta~bezpecnost lodi~muzeme plavat|Dodržujte pokyny posádky. Koupání závisí na moři a typu výletu.
+cs|payment|platit kartou~online platba~bankovni prevod|Použijte pouze oficiální platební kanál. Nesdílejte údaje o kartě ani bankovní údaje v chatu.
+cs|contact|mluvit s clovekem~telefon kontakt~whatsapp obsluha|Tým můžete kontaktovat odkazem na webu. Nemohu vás živě přepojit.
+cs|thanks|moc dekuji~diky~super diky|Rádo se stalo! Pokud máte další otázky, jsem zde.
+cs|complaint|podat stiznost~spatna sluzba~problem rezervace|To mě mrzí. Kontaktujte provozovatele oficiální cestou s číslem rezervace, bez citlivých údajů zde.
+cs|bring|co si vzit~obleceni na lod~rucnik opalovaci krem|Vezměte ochranu před sluncem, vodu, pohodlné oblečení a ručník, pokud je koupání součástí výletu.
+cs|group|jsme skupina~kolik osob se vejde~velka skupina|Můžeme připravit skupinovou poptávku. Kapacita závisí na lodi a termínu. Kolik vás je a kdy?
+cs|identity|jsi clovek~jsi robot~kdo jsi|Jsem Núria, virtuální asistentka webu. Nejsem člověk a nemám přímý přístup k rezervacím.
+cs|fallback|~|Nejsem si jistá, zda rozumím. Jde o ceny, rezervace, nástup nebo výlety?
+ru|greet|привет~добрый день~здравствуйте|Здравствуйте! Ищете прогулку на катамаране или праздник в Льорет-де-Мар? Расскажите о своих планах.
+ru|price|сколько стоит~цена на человека~какая цена|Цена зависит от прогулки и даты. Уточните актуальную стоимость у организатора. Общая или частная прогулка?
+ru|availability|есть места~наличие мест завтра~свободные места|У меня нет доступа к наличию мест в реальном времени. Уточните у организатора. На какую дату и сколько человек?
+ru|booking|хочу забронировать~купить билеты~оформить бронь|Можно подготовить запрос или забронировать у организатора. Только его подтверждение гарантирует место.
+ru|duration|сколько длится~сколько часов~длительность прогулки|Общая прогулка заявлена как четырёхчасовая. Уточните расписание у организатора.
+ru|boarding|где посадка~место встречи~откуда отплывает лодка|Общая прогулка заявлена из Льорет-де-Мар. Для частной прогулки уточните точное место посадки.
+ru|private|частная лодка~арендовать катамаран~только наша группа|Можно запросить частную аренду. Вместимость, место посадки и цену подтверждает организатор. Сколько вас?
+ru|party|мальчишник~девичник~вечеринка на лодке|Праздник в море! Сколько вас и на какую дату?
+ru|family|можно с детьми~семейная прогулка~взять младенца|Уточните допустимый возраст и требования безопасности у организатора.
+ru|weather|если дождь~плохая погода~шторм на море|Выход зависит от состояния моря и решения экипажа. Уточните условия у организатора.
+ru|cancel|отменить бронь~возврат денег~изменить дату|Изменения и возвраты зависят от условий брони. Свяжитесь с тем, кто выдал подтверждение.
+ru|food|еда включена~барбекю напитки~меню на борту|Некоторые прогулки предлагают питание. Уточните меню и напитки до оплаты.
+ru|allergy|у меня аллергия~веганское меню~без глютена|Обсудите аллергию с организатором до бронирования. Я не могу гарантировать отсутствие перекрёстного загрязнения.
+ru|access|инвалидная коляска~ограниченная подвижность~доступная посадка|Уточните доступность посадки и палубы непосредственно у организатора.
+ru|safety|спасательный жилет~безопасность лодки~можно плавать|Следуйте указаниям экипажа. Купание зависит от состояния моря и программы.
+ru|payment|оплата картой~оплата онлайн~банковский перевод|Используйте только официальный способ оплаты. Не сообщайте данные карты или банка в чате.
+ru|contact|поговорить с человеком~номер телефона~контакт ватсап|Связаться с командой можно по ссылке на сайте. Я не могу переключить чат на сотрудника в реальном времени.
+ru|thanks|большое спасибо~спасибо~отлично спасибо|Пожалуйста! Если есть ещё вопросы, я здесь.
+ru|complaint|подать жалобу~плохой сервис~проблема с бронью|Мне жаль. Обратитесь к организатору по официальному каналу с номером брони, не сообщая здесь конфиденциальные данные.
+ru|bring|что взять~одежда для лодки~полотенце крем от солнца|Возьмите защиту от солнца, воду, удобную одежду и полотенце, если предусмотрено купание.
+ru|group|мы группа~сколько человек помещается~большая группа|Можно подготовить групповой запрос. Вместимость зависит от лодки и даты. Сколько вас и когда?
+ru|identity|ты человек~ты робот~кто ты|Я Нурия, виртуальный помощник сайта, не человек. У меня нет прямого доступа к бронированиям.
+ru|fallback|~|Не уверена, что правильно поняла. Вопрос о цене, бронировании, посадке или прогулках?

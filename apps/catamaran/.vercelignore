@@ -1,0 +1,5 @@
+*.php
+.htaccess
+.env*
+.git
+node_modules
