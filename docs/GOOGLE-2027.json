@@ -1,0 +1,22 @@
+[
+  {
+    "brand": "catamaran",
+    "host": "https://catamaran-costa-brava-b7.web.app",
+    "localized_pages": 66,
+    "root_alias": 1,
+    "404": 1,
+    "canonical": 67,
+    "hreflang_per_content_page": 12,
+    "schema_pages": 67
+  },
+  {
+    "brand": "despedidas",
+    "host": "https://despedidas-costa-brava-b7.web.app",
+    "localized_pages": 66,
+    "root_alias": 1,
+    "404": 1,
+    "canonical": 67,
+    "hreflang_per_content_page": 12,
+    "schema_pages": 67
+  }
+]
