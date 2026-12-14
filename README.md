@@ -1,4 +1,7 @@
 # Costa Brava Sailing & Despedidas — MAX 6.0 · Núria Concierge
+
+> **BlueSails Fleet OS:** [https://bluesails-phone.vercel.app](https://bluesails-phone.vercel.app) — menú de todas las webs de la flota · **Web:** https://costa-brava-refit-catamaran.vercel.app y https://costa-brava-refit-despedidas.vercel.app · **Repositorio:** belentani7/costa-brava-refit · © 2026 Todos los derechos reservados (UNLICENSED, sin licencia libre)
+
 Dos candidatas comerciales independientes para Lloret de Mar. Se conserva el laboratorio React del ZIP original, fuera de los builds públicos.
 
 ## Abrir y presentar
