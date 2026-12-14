@@ -3,3 +3,8 @@ dist/
 .env*
 .data/
 .aistudio/
+
+# Local editor and recovery artifacts
+*.bak
+*.bak-*
+*.tmp
