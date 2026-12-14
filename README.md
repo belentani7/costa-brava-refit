@@ -28,3 +28,7 @@ El widget de chat está incluido en las 132 páginas localizadas de ambas marcas
 - 1.787/2.009 variantes evaluadas correctamente (88,95 %); 201 aclaraciones y 21 clasificaciones incorrectas. Las variantes proceden de frases conocidas por el motor; no equivalen a precisión con turistas reales. Las 22 pruebas de widget en portadas han pasado mediante HTML con recursos locales embebidos, sin red ni compra real.
 
 Antes de publicar: revisar traducciones, casos ambiguos y contenido comercial con Lluís. No introducir información personal, credenciales ni datos de pago en el corpus. Las tarifas, capacidad, menús y condiciones no se inventan; derivar al operador cuando no estén verificadas. No se ha entrenado un modelo neuronal ni conectado una API de IA. Los informes V5 se conservan como históricos.
+
+## Licencia
+
+Todos los derechos reservados © 2026 Pedro Belentani. No se concede ninguna licencia de código abierto: copiar, modificar, distribuir o usar comercialmente esta obra requiere permiso previo por escrito, salvo lo exigido por ley. Los componentes de terceros conservan sus licencias y las licencias concedidas anteriormente no se ven afectadas. Ver `LICENSE`.
