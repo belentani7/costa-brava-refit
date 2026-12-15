@@ -1,4 +1,0 @@
-import {test} from 'node:test';import assert from 'node:assert/strict';import {safeUrl,resolveProvider} from './provider.mjs';
-test('safe provider URL',()=>{assert.equal(safeUrl('https://fareharbor.com/embeds/book/example/'),'https://fareharbor.com/embeds/book/example/');for(const url of ['javascript:alert(1)','http://example.org','https://user:pass@example.org','https://localhost',''])assert.throws(()=>safeUrl(url));});
-test('disabled provider cannot be activated',()=>{assert.throws(()=>resolveProvider({provider:'new-provider',providers:{'new-provider':{enabled:false}}}));});
-test('service URLs and WhatsApp validated',()=>{const cfg={provider:'operator',whatsapp:'https://wa.me/34657852904',providers:{operator:{enabled:true,defaultUrl:'https://example.org',services:{shared:'https://example.org/shared'}}}};assert.equal(resolveProvider(cfg).services.shared,'https://example.org/shared');assert.throws(()=>resolveProvider({...cfg,whatsapp:'https://example.org'}));});

@@ -28,3 +28,9 @@ The complete MIT-licensed motion-design skill is bundled in both agent directori
 
 ## Universal Windows toolchain and branch policy
 See `toolkit/winget.json` and `docs/BRANCH-POLICY.md`. Inventory: `npm run toolkit:winget -- -Profile all`. Install selected missing tools: `npm run toolkit:winget -- -Profile development -Apply`. Existing tools are not reinstalled. `npm run test:branches` checks local branch names. Editorial Firebase sites deploy from `second` after the branch rename.
+
+
+## 🌌 Módulo Integrado BELENTANI MAX+ (Tutor IA, Voz Humana y Terminal Win)
+- **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
+- **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
+- **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.

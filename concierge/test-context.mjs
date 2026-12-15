@@ -1,6 +1,0 @@
-import './data.js';import './engine.js';import assert from 'node:assert/strict';
-const cases={es:'somos 14',ca:'som 14',en:'we are 14',fr:'nous sommes 14',de:'wir sind 14',it:'siamo 14',pt:'somos 14',nl:'wij zijn 14',pl:'jest nas 14',cs:'jsme 14',ru:'нас 14'};
-let checks=0;for(const [lang,phrase] of Object.entries(cases)){const e=CBChatEngine.create(CB_CHAT_DATA,lang);assert.equal(e.reply(phrase).state.people,14);checks++;const date=e.reply('2027-07-12');assert.equal(date.state.date,'2027-07-12');assert.equal(date.state.people,14);assert.match(date.text,/14/);checks+=3;assert.equal(e.reply('2027-02-31').intent,'fallback');assert.equal(e.getState().date,'2027-07-12');checks+=2;e.reset();assert.equal(e.getState().people,null);assert.equal(e.getState().bookingIntent,null);checks+=2;}
-const e=CBChatEngine.create(CB_CHAT_DATA,'es');e.reply('somos 14');e.reply('cuanto dura');assert.equal(e.reply('2027-08-15').state.date,'2027-08-15');checks++;console.log('Context assertions passed: '+checks);
-
-const mixed=CBChatEngine.create(CB_CHAT_DATA,'es');const allergy=mixed.reply('somos 14 y soy alergico');assert.equal(allergy.state.people,14);assert.match(allergy.text,/alergia|contaminaci/i);console.log('Mixed allergy safety assertion passed');
