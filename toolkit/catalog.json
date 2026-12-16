@@ -1,0 +1,314 @@
+{
+  "version": "2027.3",
+  "profiles": {
+    "gsap": [
+      "gsap@3.15.1"
+    ],
+    "motion-alternatives": [
+      "motion",
+      "animejs",
+      "lenis",
+      "locomotive-scroll",
+      "rellax",
+      "scrollreveal",
+      "aos",
+      "parallax-js",
+      "atropos",
+      "@formkit/auto-animate",
+      "popmotion",
+      "matter-js",
+      "canvas-confetti"
+    ],
+    "vector-motion": [
+      "lottie-web",
+      "@lottiefiles/dotlottie-web",
+      "@rive-app/canvas"
+    ],
+    "graphics": [
+      "three",
+      "postprocessing",
+      "ogl",
+      "@babylonjs/core",
+      "pixi.js",
+      "lygia",
+      "gl-matrix",
+      "glslify",
+      "simplex-noise",
+      "globe.gl",
+      "three-globe",
+      "@tsparticles/engine",
+      "@tsparticles/slim",
+      "maath",
+      "stats.js",
+      "meshline"
+    ],
+    "color": [
+      "colorjs.io",
+      "culori",
+      "chroma-js",
+      "color",
+      "tinycolor2",
+      "@adobe/leonardo-contrast-colors",
+      "@material/material-color-utilities",
+      "@radix-ui/colors",
+      "open-props",
+      "style-dictionary",
+      "color-thief",
+      "node-vibrant",
+      "polished",
+      "wcag-contrast",
+      "color-name"
+    ],
+    "typography": [
+      "splitting",
+      "split-type",
+      "typed.js",
+      "typeit",
+      "opentype.js",
+      "fontkit",
+      "fontfaceobserver",
+      "fitty",
+      "line-clamp"
+    ],
+    "fonts": [
+      "@fontsource/cormorant-garamond",
+      "@fontsource-variable/playfair-display",
+      "@fontsource-variable/space-grotesk",
+      "@fontsource-variable/manrope",
+      "@fontsource-variable/bodoni-moda",
+      "@fontsource-variable/inter",
+      "@fontsource-variable/dm-sans",
+      "@fontsource-variable/outfit",
+      "@fontsource-variable/fraunces",
+      "@fontsource-variable/sora",
+      "@fontsource-variable/plus-jakarta-sans",
+      "@fontsource-variable/newsreader",
+      "@fontsource-variable/figtree"
+    ],
+    "ui": [
+      "lucide",
+      "lucide-static",
+      "@floating-ui/dom",
+      "swiper",
+      "embla-carousel",
+      "photoswipe",
+      "lightgallery",
+      "keen-slider",
+      "class-variance-authority"
+    ],
+    "react": [
+      "react",
+      "react-dom",
+      "@gsap/react",
+      "@react-spring/web",
+      "@use-gesture/react",
+      "@react-three/fiber",
+      "@react-three/drei",
+      "@react-three/postprocessing",
+      "@react-three/rapier",
+      "@tsparticles/react",
+      "leva",
+      "react-wrap-balancer",
+      "lucide-react",
+      "@phosphor-icons/react",
+      "@headlessui/react",
+      "@ark-ui/react",
+      "@radix-ui/react-dialog",
+      "@radix-ui/react-tooltip",
+      "@radix-ui/react-navigation-menu",
+      "vaul",
+      "sonner",
+      "react-aria-components",
+      "cmdk",
+      "react-resizable-panels"
+    ],
+    "maps": [
+      "leaflet",
+      "maplibre-gl",
+      "ol",
+      "@turf/turf",
+      "d3",
+      "topojson-client"
+    ],
+    "quality": [
+      "vite",
+      "typescript",
+      "eslint",
+      "prettier",
+      "stylelint",
+      "vitest",
+      "@playwright/test",
+      "@axe-core/playwright",
+      "lighthouse",
+      "@lhci/cli",
+      "sharp",
+      "lightningcss",
+      "postcss",
+      "autoprefixer"
+    ]
+  },
+  "gsap": {
+    "version": "3.15.1",
+    "modules": [
+      "ScrollTrigger",
+      "ScrollSmoother",
+      "ScrollToPlugin",
+      "Observer",
+      "Flip",
+      "SplitText",
+      "ScrambleTextPlugin",
+      "TextPlugin",
+      "MorphSVGPlugin",
+      "DrawSVGPlugin",
+      "MotionPathPlugin",
+      "Draggable",
+      "InertiaPlugin",
+      "Physics2DPlugin",
+      "PhysicsPropsPlugin",
+      "CustomEase",
+      "CustomBounce",
+      "CustomWiggle",
+      "EasePack",
+      "GSDevTools",
+      "MotionPathHelper"
+    ],
+    "activeInSites": [
+      "gsap",
+      "ScrollTrigger",
+      "SplitText"
+    ],
+    "optionalOnly": [
+      "ScrollSmoother",
+      "ScrollToPlugin",
+      "Observer",
+      "Flip",
+      "ScrambleTextPlugin",
+      "TextPlugin",
+      "MorphSVGPlugin",
+      "DrawSVGPlugin",
+      "MotionPathPlugin",
+      "Draggable",
+      "InertiaPlugin",
+      "Physics2DPlugin",
+      "PhysicsPropsPlugin",
+      "CustomEase",
+      "CustomBounce",
+      "CustomWiggle",
+      "EasePack",
+      "GSDevTools",
+      "MotionPathHelper"
+    ]
+  },
+  "skills": [
+    {
+      "source": "obra/superpowers",
+      "selection": [
+        "*"
+      ],
+      "note": "Skill-only discovery; check current upstream installation and plugin-specific hooks separately.",
+      "bundledSkills": [
+        "verification-before-completion"
+      ]
+    },
+    {
+      "source": "pbakaus/impeccable",
+      "selection": [
+        "impeccable"
+      ],
+      "note": "Primary design critique; avoid overriding client brand.",
+      "installer": "impeccable"
+    },
+    {
+      "source": "greensock/gsap-skills",
+      "selection": [
+        "*"
+      ],
+      "note": "Official GSAP skills.",
+      "installedInRepository": true,
+      "installedSkills": [
+        "gsap-core",
+        "gsap-timeline",
+        "gsap-scrolltrigger",
+        "gsap-plugins",
+        "gsap-utils",
+        "gsap-react",
+        "gsap-performance",
+        "gsap-frameworks"
+      ]
+    },
+    {
+      "source": "anthropics/skills",
+      "selection": [
+        "webapp-testing",
+        "skill-creator"
+      ],
+      "note": "Use for frontend and testing, not as a conflicting primary design direction.",
+      "bundledSkills": [
+        "frontend-design"
+      ]
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "selection": [
+        "*"
+      ],
+      "note": "Engineering and frontend guidance; no paid deployment authorization."
+    },
+    {
+      "source": "addyosmani/agent-skills",
+      "selection": [
+        "*"
+      ],
+      "note": "Engineering workflow."
+    },
+    {
+      "source": "LottieFiles/motion-design-skill",
+      "selection": [
+        "motion-design"
+      ],
+      "note": "Motion design.",
+      "installedInRepository": true,
+      "installedSkills": [
+        "motion-design"
+      ]
+    },
+    {
+      "source": "getpoweredbyai/DesignSkills",
+      "selection": [
+        "cinematic-scroll-storytelling",
+        "optimize-web-animations",
+        "animation-systems",
+        "animation-on-scroll",
+        "progressive-blur",
+        "staggered-word-reveal",
+        "threejs",
+        "gsap-scrolltrigger-storytelling",
+        "editorial-tech",
+        "masked-reveal",
+        "seo-audit",
+        "playwright",
+        "redesign-existing-projects"
+      ],
+      "note": "Relevant visual skills; exclude unrelated service integrations and conflicting generic design skills."
+    }
+  ],
+  "directories": [
+    ".agents/skills",
+    ".claude/skills"
+  ],
+  "discoveryOnly": [
+    "https://github.com/finfin/awesome-frontend-skills",
+    "https://github.com/codrops"
+  ],
+  "excludedLegacy": [
+    {
+      "name": "@squoosh/lib",
+      "reason": "Legacy compatibility; use sharp instead."
+    }
+  ],
+  "policy": "Catalog entries are candidates, not installed packages. Resolve metadata and exact versions, inspect licenses, isolate alternative packages, keep native lifecycle scripts disabled until reviewed. Use one runtime engine per capability.",
+  "cliVersions": {
+    "skills": "1.10.1",
+    "impeccable": "4.13.8"
+  }
+}

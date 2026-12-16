@@ -1,0 +1,30 @@
+[
+  {
+    "source": "anthropics/skills",
+    "path": "skills/frontend-design/SKILL.md",
+    "name": "frontend-design",
+    "dest": "SKILL.md",
+    "blob": "a5333457c414d20d625f307df945842c0952ecc3"
+  },
+  {
+    "source": "anthropics/skills",
+    "path": "skills/frontend-design/LICENSE.txt",
+    "name": "frontend-design",
+    "dest": "LICENSE.txt",
+    "blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+  },
+  {
+    "source": "obra/superpowers",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "name": "verification-before-completion",
+    "dest": "SKILL.md",
+    "blob": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc"
+  },
+  {
+    "source": "obra/superpowers",
+    "path": "LICENSE",
+    "name": "verification-before-completion",
+    "dest": "LICENSE",
+    "blob": "abf0390320aa14406af7a520b9b0739fdda9bf08"
+  }
+]
