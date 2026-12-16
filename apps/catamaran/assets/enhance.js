@@ -14,7 +14,7 @@ $$('#nav a').forEach(a=>a.addEventListener('click',()=>{$('#nav')?.classList.rem
 // Real, optional WebGL caustics over the hero photo. No animation on small screens,
 // reduced motion, battery-saving/mobile devices, or when hidden/out of view.
 const art=$('.hero-art');const motion=matchMedia('(prefers-reduced-motion: reduce)');const wide=matchMedia('(min-width: 1000px)');
-if(!art||motion.matches||!wide.matches||navigator.connection?.saveData||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4))return;
+if(document.querySelector('meta[name=robots]')?.content.includes('noindex')||!art||motion.matches||!wide.matches||navigator.connection?.saveData||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4))return;
 const canvas=document.createElement('canvas');canvas.className='shader';canvas.setAttribute('aria-hidden','true');let gl;try{gl=canvas.getContext('webgl',{alpha:true,antialias:false,powerPreference:'low-power',premultipliedAlpha:false});}catch{return;}if(!gl)return;
 const vs='attribute vec2 p; void main(){gl_Position=vec4(p,0.,1.);}';
 const fs=`precision mediump float;uniform vec2 r;uniform float t;void main(){vec2 uv=gl_FragCoord.xy/r;vec2 p=uv*vec2(13.,8.);float w=sin(p.x+sin(p.y*1.3+t*.22)*1.3+t*.18)*sin(p.y+sin(p.x*.9-t*.2)*1.7);float k=pow(max(0.,w),7.);float f=pow(max(0.,1.-uv.y),3.);gl_FragColor=vec4(.54,.91,.93,k*f*.45);}`;

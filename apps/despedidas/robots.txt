@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+# Review site: noindex is sent in HTTP headers and HTML.
+# No sitemap submitted from this preview.
